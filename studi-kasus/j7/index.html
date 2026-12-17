@@ -1,0 +1,932 @@
+<!doctype html>
+<html lang="id"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Ikuti Wulan mengolah 300 kg TBS. Berlatih melalui 15 akun dari rekrutmen sampai utang pemasok lunas.">
+<meta name="theme-color" content="#ffffff">
+<title>J7 · Satu batch, empat siklus — Panduan Andira</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#152345;--sub:#516079;--blue:#2646bd;--edge:#d8dfec;--tint:#edf1ff;--paper:#f6f8fc;--nav:78px}
+body{font:16px/1.54 "Segoe UI",system-ui,sans-serif;margin:0;color:var(--ink);background:var(--paper)}
+a,button,summary,select,label:has(input[type=checkbox]){cursor:pointer}a{color:var(--blue);text-underline-offset:3px}button,input,select{font:inherit;color:inherit}button{border:none;background:transparent;padding:0}a,button,input,summary,select{touch-action:manipulation}
+:focus-visible{outline:3px solid #aa4919;outline-offset:4px}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.22;text-wrap:balance}h1{font-size:clamp(1.85rem,3.1vw,2.7rem);letter-spacing:-.04em}
+h2{font-size:clamp(1.45rem,2.3vw,1.85rem);letter-spacing:-.025em}h3{font-size:1.16rem;line-height:1.45;letter-spacing:-.012em;margin-bottom:1rem}
+.top{background:#fff;position:sticky;top:0;z-index:2;border-bottom:1px solid var(--edge)}
+.bar,.wrap{max-width:1250px;padding:0 32px;margin:auto}
+.bar,.bar a,.bar button,.step,.paging,footer,footer label,.meter,.quick{display:flex;align-items:center;gap:12px}
+.bar{min-height:70px;gap:22px}
+.home{font-size:1.06rem;font-weight:700;color:var(--ink);margin-right:auto}
+.bar a,nav a,.paging a{text-decoration:none}
+.bar a,.bar button,.paging a{min-height:44px;font-weight:650}
+.bar button{color:var(--sub);font-size:.94rem}
+.bar a.go,.paging a:last-child{background:var(--blue);color:white;border-radius:9px;padding:10px 17px;justify-content:center}
+.bar a.go:hover,.paging a:last-child:hover{background:#193595}
+.wrap{display:grid;grid-template-columns:minmax(255px,300px) minmax(0,1fr);gap:clamp(32px,5vw,74px);align-items:start;margin-top:36px}
+aside{position:sticky;top:94px;max-height:calc(100dvh - 110px);overflow:auto;padding:4px 7px 12px}
+.meter,footer,.step,.paging{justify-content:space-between;flex-wrap:wrap}
+.meter{font-size:.92rem;font-weight:650;margin:0 10px}
+progress{width:calc(100% - 20px);margin:12px 10px 16px;display:block;appearance:none;background:#dce3f2;border:0;height:7px;border-radius:9px;overflow:hidden;accent-color:var(--blue)}
+progress::-webkit-progress-bar{background:#dce3f2}progress::-webkit-progress-value{background:var(--blue)}
+nav a{display:grid;grid-template-columns:27px 1fr auto;align-items:center;color:#374766;font-size:.94rem;font-weight:550;gap:4px;padding:11px 10px;min-height:46px;border-radius:8px}
+nav a span,nav a small{font-size:.81rem;color:var(--sub);font-variant-numeric:tabular-nums}
+nav a:hover{background:#e8edf6}
+nav a[aria-current]{background:#e4eaff;color:#1b399d;font-weight:700}
+nav a[aria-current] span,nav a[aria-current] small{color:inherit}
+nav a.done span:before{content:"✓";font-weight:700;color:#2044bc}nav a.done span{font-size:0}nav a.done span:before{font-size:.9rem}
+#resume,#clear{min-height:44px;font-size:.9rem;font-weight:650}
+#resume{color:var(--blue);text-align:left}#clear{color:var(--sub);text-decoration:underline;text-underline-offset:3px}
+.quick{border-top:1px solid var(--edge);margin:12px 10px 0;justify-content:space-between;flex-wrap:wrap;gap:4px}
+#chapter{display:none}
+main{max-width:820px;min-width:0;overflow-wrap:anywhere}
+.eyebrow{color:var(--blue);text-transform:uppercase;letter-spacing:.09em;font-size:.78rem;font-weight:750;line-height:1.5;margin-bottom:9px}
+.lead,.desc{margin-top:12px;max-width:76ch;color:var(--sub)}
+.lead{font-size:1.06rem}
+.intro{border-bottom:1px solid var(--edge);padding-bottom:24px;margin-bottom:28px}
+.intro details{margin-top:16px}
+.intro ol{padding-left:22px;margin-top:6px}
+li{margin-top:8px}
+summary{color:var(--blue);font-weight:650;padding:10px 0;min-height:44px}
+section,article{scroll-margin-top:var(--nav)}
+section:focus,article:focus{outline:none}
+article{margin-top:20px;padding:clamp(17px,3vw,28px);background:white;border:1px solid var(--edge);border-radius:13px}
+article:has(:checked){border-color:#97a9ee}
+.step{font-size:.9rem;margin-bottom:14px;gap:6px 16px}
+.step strong{border-left:3px solid #fc7536;padding-left:9px;color:#283e7c}
+.step span,.muted,.memo p,.memo summary span,footer>span{color:var(--sub)}
+code{font: .84rem ui-monospace,monospace;color:var(--sub);margin-left:5px}
+.arrow{color:#71809a;font-weight:400}
+table{width:100%;font-size:.95rem;border-spacing:0;table-layout:fixed}
+th,td{padding:9px 10px;text-align:left;vertical-align:top;border-top:1px solid #e1e7f0}
+th{font-weight:450;width:39%;color:#475873;background:#f8f9fc}
+td{font-weight:600;font-variant-numeric:tabular-nums}
+em{font-style:normal;color:#29449c}.muted{font-size:.88rem;font-weight:450}
+.ref.filled{color:#183ca4;background:#eff2ff}
+.memo{font-size:.91rem}.memo summary span{font-weight:400}
+.memo p{margin-bottom:.75rem}
+.memo label{display:block;margin:8px 0}
+.memo input{display:block;border-radius:6px;border:1px solid #8d9bb7;padding:9px 12px;width:100%;max-width:410px;margin:6px 0;font-size:1rem}
+.result{font-size:.96rem;margin-top:15px;padding:12px 15px;background:#f0f4ff;color:#233c70;border-radius:7px}
+.memo+.result{margin-top:4px}
+footer{font-size:.93rem;margin-top:12px;gap:6px}footer label{min-height:44px;font-weight:650}
+input[type=checkbox]{width:20px;height:20px;margin:0;accent-color:var(--blue)}
+.paging{margin:22px 0 62px}.paging a{display:flex;align-items:center}.paging a:last-child{margin-left:auto}
+.sr,.skip:not(:focus){width:1px;height:1px;position:absolute;overflow:hidden;clip-path:inset(50%)}
+.skip:focus{position:fixed;top:14px;left:10px;z-index:3;padding:10px;background:white}
+@media(max-width:900px){
+ .wrap{display:block;max-width:820px;margin-top:8px}
+ aside{background:var(--paper);position:relative;top:auto;max-height:none;padding:10px 0 0;overflow:visible}
+ nav{display:none}
+ #chapter{display:block;width:100%;border:1px solid #a9b6cb;border-radius:8px;background:white;min-height:46px;padding:7px 10px}
+ progress{height:5px;margin:8px 0 12px;width:100%}
+ .meter,.quick{margin:0;border:0}
+ .intro{margin:10px 0 20px;padding:0 0 16px}
+ .bar,.wrap{padding-inline:18px}.bar{gap:12px}
+ .bar{min-height:62px}.bar a.go{font-size:.92rem;padding:9px 13px}
+ .bar strong{display:none}.bar .home{font-size:.94rem}.bar a{gap:6px}
+ .lead,.desc{font-size:1rem}.intro details{margin-top:8px}
+ article{margin-top:14px}
+}
+@media(max-width:570px){
+ .bar button{display:none}
+ .bar,.wrap{padding-inline:14px}
+ .bar .go{font-size:.87rem}
+ h3{font-size:1.05rem}
+ th,td{font-size:.91rem;padding:8px 6px}
+ th{width:40%}.step{align-items:start;flex-direction:column}
+ .paging{font-size:.9rem;gap:6px}
+ .paging a:last-child{padding:9px}
+}
+@media(max-width:360px){.home svg{display:none}.bar{gap:4px}.bar a.go{padding-inline:8px}}
+@media print{
+ .top,aside,.paging,.quick,.memo,.skip,footer{display:none}
+ body,main,.wrap{display:block;background:white;padding:0;margin:auto;font-size:10pt;max-width:none}
+ section[hidden]{display:block!important}article{break-inside:avoid;padding:12px;margin:10px 0}section{margin:20px 0}
+ h2,h3,.desc{break-after:avoid}th,td,.result{padding:4px;font-size:10pt}
+}
+</style></head><body>
+<a href="#g1" id="skip" class="skip">Ke langkah latihan</a>
+<header class="top"><div class="bar"><a class="home" href="../"><svg width="29" height="29" viewBox="0 0 32 32" aria-hidden="true"><path fill="#294aca" d="M1 4l14 4v22L1 26zm16 4L31 4v22l-14 4z"/><path fill="#ff7837" d="M20 0h7v17l-3.5-3-3.5 3z"/></svg><strong>Andira /</strong> Studi kasus</a><button type="button" id="print">Cetak semua</button><a class="go" href="https://sia-andira-j7.andira-public-demo.workers.dev/workspace" target="_blank" rel="noopener noreferrer">Buka simulasi J7 <span aria-hidden="true">↗</span></a></div></header>
+<div class="wrap">
+<aside aria-label="Tahapan latihan"><div class="meter">Progres J7<span id="count" aria-live="polite">0 / 73</span></div>
+<progress aria-label="Langkah selesai" value="0" max="73"></progress>
+<select id="chapter" aria-label="Pilih tahap latihan"><option value="g1">1 / 10 · Periode dan bank</option><option value="g2">2 / 10 · Karyawan dan kontrak</option><option value="g3">3 / 10 · Pembelian TBS</option><option value="g4">4 / 10 · Pengolahan batch</option><option value="g5">5 / 10 · Presensi dan gaji</option><option value="g6">6 / 10 · Biaya dan rilis QC</option><option value="g7">7 / 10 · Penjualan CPO</option><option value="g8">8 / 10 · Penjualan PK</option><option value="g9">9 / 10 · Pembayaran pemasok</option><option value="g10">10 / 10 · Pemeriksaan akhir</option></select>
+<nav aria-label="Pilih tahap"><a href="#g1" data-part="1"><span>01</span>Periode dan bank<small>0/4</small></a><a href="#g2" data-part="2"><span>02</span>Karyawan dan kontrak<small>0/11</small></a><a href="#g3" data-part="3"><span>03</span>Pembelian TBS<small>0/12</small></a><a href="#g4" data-part="4"><span>04</span>Pengolahan batch<small>0/2</small></a><a href="#g5" data-part="5"><span>05</span>Presensi dan gaji<small>0/8</small></a><a href="#g6" data-part="6"><span>06</span>Biaya dan rilis QC<small>0/7</small></a><a href="#g7" data-part="7"><span>07</span>Penjualan CPO<small>0/12</small></a><a href="#g8" data-part="8"><span>08</span>Penjualan PK<small>0/9</small></a><a href="#g9" data-part="9"><span>09</span>Pembayaran pemasok<small>0/5</small></a><a href="#g10" data-part="10"><span>10</span>Pemeriksaan akhir<small>0/3</small></a></nav>
+<div class="quick"><button id="resume">Mulai langkah 1 →</button><button id="clear">Atur ulang</button></div>
+</aside>
+<main>
+<div class="intro">
+<p class="eyebrow">J7 · Januari 2027 · 15 akun</p>
+<h1>Satu batch, empat siklus</h1>
+<p class="lead">Rekrut Wulan, beli 300 kg tandan buah segar, lalu olah menjadi 63 kg CPO dan 15 kg PK. Gunakan hasil penjualannya untuk membayar pemasok.</p>
+<p class="desc">Klik <b>Buka simulasi J7</b>, pilih <b>Admin</b> lalu tekan <b>Masuk</b>. Ruang latihan terpisah dari demo bersama. Gunakan browser yang sama selama latihan.</p>
+<details><summary>Cara ganti akun, tanggal dan nomor otomatis</summary>
+<ol>
+<li>Gunakan data fiktif. Ruang latihan tersimpan selama <b>7 hari</b> sejak login pertama melalui cookie browser ini. Menghapus cookie atau berpindah browser akan membuka ruang lain.</li>
+<li>Di aplikasi pilih <b>Keluar</b> sebelum masuk ke akun berikutnya. Gunakan unit PKS dan buka <b>Modul lainnya</b> jika menu belum terlihat. Detail tiap langkah menunjukkan akun, menu, isian dan hasil pemeriksaan.</li>
+<li>Hari simulasi adalah <b>31 Januari 2027</b>. Sesuaikan tanggal awal untuk rekrutmen dan pelatihan seperti pada tahap 2. Jangan menutup presensi di demo bersama.</li>
+<li>J7-PR dan kode lain bertanda <b>Otomatis</b> adalah contoh. Buka <b>Catat nomor asli</b> untuk menyimpan nomor dari layar agar muncul di langkah berikutnya. Pilih nomor asli itu dari daftar, jangan ketik kode contoh. Masukkan nominal tanpa Rp. Contoh ketik 15000 untuk Rp15.000. Gunakan pilihan <b>Lainnya</b> jika catatan yang dibutuhkan tidak tersedia.</li>
+<li>Centang setelah hasil sesuai. Catatan dan centang disimpan di browser ini, terpisah dari transaksi. <b>Atur ulang</b> hanya mengosongkan panduan. Jika terputus, cari dokumen sebelumnya dulu agar tidak terjadi pencatatan ganda.</li>
+</ol></details></div>
+<p id="notice" role="status"></p>
+<section id="g1" tabindex="-1"><p class="eyebrow">Tahap 01 / 10 · Langkah 1–4</p><h2>Siapkan periode Januari</h2><p class="desc">Gunakan unit PKS di ruang Latihan J7. Di Master data, periksa harga beli TBS Rp3.000/kg serta harga jual CPO Rp16.000/kg dan PK Rp7.500/kg. Biarkan harga awal ini.</p>
+<article id="l1"><div class="step"><strong>Langkah 01</strong><span>Masuk sebagai <b>Admin</b> <code>admin</code></span></div><h3>Periode <span class="arrow">→</span> Kelola periode</h3><table><caption class="sr">Isian langkah 1</caption><tbody>
+<tr><th scope="row">Bulan</th><td>Januari 2027</td></tr>
+<tr><th scope="row">Tindakan periode</th><td>Tambah periode</td></tr>
+<tr><th scope="row">Alasan perubahan</th><td>Latihan terpadu J7</td></tr>
+</tbody></table>
+<p class="result">Periksa daftar dahulu. Jika sudah terbuka, lewati. Klik Simpan perubahan periode satu kali. Ini berbeda dari penutupan presensi.</p>
+<footer><label><input type="checkbox" data-number="1">Langkah selesai</label><span>Lanjut ke <b>HRD</b> →</span></footer></article>
+<article id="l2"><div class="step"><strong>Langkah 02</strong><span>Masuk sebagai <b>HRD</b> <code>hrd</code></span></div><h3>Karyawan dan presensi <span class="arrow">→</span> Cut-off presensi</h3><table><caption class="sr">Isian langkah 2</caption><tbody>
+<tr><th scope="row">Periode</th><td>2027-01</td></tr>
+<tr><th scope="row">Waktu tutup</th><td>Harus kosong atau periode belum muncul</td></tr>
+</tbody></table>
+<p class="result">Jika pernah menjalankan latihan, periksa tahap 5 sebelum melanjutkan. Jangan membuka kembali cut-off yang sudah selesai. Pastikan layar bertanda Latihan J7, bukan demo bersama.</p>
+<footer><label><input type="checkbox" data-number="2">Langkah selesai</label><span>Lanjut ke <b>Admin</b> →</span></footer></article>
+<article id="l3"><div class="step"><strong>Langkah 03</strong><span>Masuk sebagai <b>Admin</b> <code>admin</code></span></div><h3>Pengadaan <span class="arrow">→</span> Anggaran pembelian</h3><table><caption class="sr">Isian langkah 3</caption><tbody>
+<tr><th scope="row">Pusat biaya</th><td>Operasional (OPS)</td></tr>
+<tr><th scope="row">Bulan anggaran</th><td>Januari 2027</td></tr>
+<tr><th scope="row">Plafon (Rp)</th><td>Rp10.000.000</td></tr>
+<tr><th scope="row">Keterangan atau alasan</th><td>Latihan pembelian J7</td></tr>
+</tbody></table>
+<p class="result">Simpan plafon. Jika sudah ada, cukup periksa sisa minimal Rp900.000.</p>
+<footer><label><input type="checkbox" data-number="3">Langkah selesai</label></footer></article>
+<article id="l4"><div class="step"><strong>Langkah 04</strong><span>Masuk sebagai <b>Admin</b> <code>admin</code></span></div><h3>Kas dan bank <span class="arrow">→</span> Tambah rekening perusahaan</h3><table><caption class="sr">Isian langkah 4</caption><tbody>
+<tr><th scope="row">Kode rekening</th><td>J7-BANK</td></tr>
+<tr><th scope="row">Nama rekening</th><td>Bank Rimba J7</td></tr>
+</tbody></table>
+<p class="result">Pastikan bank J7 belum ada. Simpan satu rekening Bank Rimba J7 dengan saldo awal Rp0. Gunakan rekening ini untuk penjualan dan pembayaran pemasok.</p>
+<footer><label><input type="checkbox" data-number="4">Langkah selesai</label><span>Lanjut ke <b>HRD</b> →</span></footer></article>
+<div class="paging"><a href="#g2">Karyawan dan kontrak →</a></div></section>
+<section id="g2" tabindex="-1"><p class="eyebrow">Tahap 02 / 10 · Langkah 5–15</p><h2>Rekrut dan siapkan Wulan</h2><p class="desc">Wulan menjadi operator batch J7. Identitas yang sama dipakai untuk kontrak, pelatihan, presensi dan biaya.</p>
+<article id="l5"><div class="step"><strong>Langkah 05</strong><span>Masuk sebagai <b>HRD</b> <code>hrd</code></span></div><h3>Kebutuhan tenaga kerja <span class="arrow">→</span> Tambah kebutuhan tenaga kerja</h3><table><caption class="sr">Isian langkah 5</caption><tbody>
+<tr><th scope="row">Nomor referensi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-LOWONGAN</span></td></tr>
+<tr><th scope="row">Tanggal efektif</th><td>01/01/2027</td></tr>
+<tr><th scope="row">Sumber jabatan</th><td>Jabatan atau anggaran baru</td></tr>
+<tr><th scope="row">Jabatan yang dibutuhkan</th><td>Operator pemurnian (latihan)</td></tr>
+<tr><th scope="row">Golongan (grade)</th><td>G2</td></tr>
+<tr><th scope="row">Jumlah orang yang dibutuhkan</th><td>1</td></tr>
+<tr><th scope="row">Gaji per bulan (Rp)</th><td>Rp5.000.000</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-LOWONGAN<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-LOWONGAN" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Klik Simpan. Berikan nomor lowongan kepada Manajemen. Belum bisa dipilih sebagai sumber pelamar.</p>
+<footer><label><input type="checkbox" data-number="5">Langkah selesai</label><span>Lanjut ke <b>Manajemen</b> →</span></footer></article>
+<article id="l6"><div class="step"><strong>Langkah 06</strong><span>Masuk sebagai <b>Manajemen</b> <code>manajer</code></span></div><h3>Kebutuhan tenaga kerja <span class="arrow">→</span> <span class="ref" data-ref="J7-LOWONGAN">J7-LOWONGAN</span> <span class="arrow">→</span> Setujui</h3><table><caption class="sr">Isian langkah 6</caption><tbody>
+<tr><th scope="row">Tanggal tindakan</th><td>01/01/2027</td></tr>
+<tr><th scope="row">Catatan tindakan</th><td>Pilih sesuai tindakan · Setuju</td></tr>
+</tbody></table>
+<p class="result">Simpan. HRD mencari status Disetujui. Bila dikembalikan, perbaiki dokumen dahulu.</p>
+<footer><label><input type="checkbox" data-number="6">Langkah selesai</label><span>Lanjut ke <b>HRD</b> →</span></footer></article>
+<article id="l7"><div class="step"><strong>Langkah 07</strong><span>Masuk sebagai <b>HRD</b> <code>hrd</code></span></div><h3>Kebutuhan tenaga kerja <span class="arrow">→</span> pilih lowongan disetujui <span class="arrow">→</span> Tambah pelamar untuk lowongan ini</h3><table><caption class="sr">Isian langkah 7</caption><tbody>
+<tr><th scope="row">Nomor referensi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-PELAMAR-A</span></td></tr>
+<tr><th scope="row">Tanggal efektif</th><td>01/01/2027</td></tr>
+<tr><th scope="row">Lowongan disetujui</th><td><span class="ref" data-ref="J7-LOWONGAN">J7-LOWONGAN</span></td></tr>
+<tr><th scope="row">Nama pelamar</th><td>Wulan J7 (Latihan)</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-PELAMAR-A<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-PELAMAR-A" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Di detail lowongan yang disetujui, klik Tambah pelamar untuk lowongan ini. Simpan nama Wulan J7 agar berbeda dari Wulan demo. Buka detail pelamar baru.</p>
+<footer><label><input type="checkbox" data-number="7">Langkah selesai</label></footer></article>
+<article id="l8"><div class="step"><strong>Langkah 08</strong><span>Masuk sebagai <b>HRD</b> <code>hrd</code></span></div><h3>Rekrutmen dan pelamar <span class="arrow">→</span> <span class="ref" data-ref="J7-PELAMAR-A">J7-PELAMAR-A</span> <span class="arrow">→</span> Tawarkan posisi</h3><table><caption class="sr">Isian langkah 8</caption><tbody>
+<tr><th scope="row">Tanggal tindakan</th><td>01/01/2027</td></tr>
+<tr><th scope="row">Catatan tindakan</th><td>Pilih sesuai tindakan · Lainnya jika perlu, misalnya Lolos seleksi simulasi</td></tr>
+<tr><th scope="row">Gaji yang ditawarkan per bulan (Rp)</th><td>Otomatis · Rp5.000.000</td></tr>
+</tbody></table>
+<p class="result">Cek gaji otomatis Rp5.000.000 dari lowongan. Simpan sehingga status menjadi Ditawari. Jika tawaran salah, periksa sumber jabatan dahulu.</p>
+<footer><label><input type="checkbox" data-number="8">Langkah selesai</label></footer></article>
+<article id="l9"><div class="step"><strong>Langkah 09</strong><span>Masuk sebagai <b>HRD</b> <code>hrd</code></span></div><h3><span class="ref" data-ref="J7-PELAMAR-A">J7-PELAMAR-A</span> <span class="arrow">→</span> Terima sebagai karyawan</h3><table><caption class="sr">Isian langkah 9</caption><tbody>
+<tr><th scope="row">Tanggal tindakan</th><td>01/01/2027</td></tr>
+<tr><th scope="row">Catatan tindakan</th><td>Pilih sesuai tindakan · Lainnya jika perlu, misalnya Pelamar menerima tawaran</td></tr>
+<tr><th scope="row">Nomor karyawan</th><td><em>Otomatis</em> <span class="muted">Contoh PEG-J7</span></td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor karyawan · PEG-J7<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="PEG-J7" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Pilih Terima sebagai karyawan. Salin nomor otomatis untuk HRGA. Catat hanya satu karyawan meski namanya mirip dengan peserta lain.</p>
+<footer><label><input type="checkbox" data-number="9">Langkah selesai</label><span>Lanjut ke <b>HRGA</b> →</span></footer></article>
+<article id="l10"><div class="step"><strong>Langkah 10</strong><span>Masuk sebagai <b>HRGA</b> <code>hrga</code></span></div><h3>Kontrak kerja <span class="arrow">→</span> Tambah kontrak dan penempatan</h3><table><caption class="sr">Isian langkah 10</caption><tbody>
+<tr><th scope="row">Nomor referensi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-KONTRAK</span></td></tr>
+<tr><th scope="row">Tanggal efektif</th><td>01/01/2027</td></tr>
+<tr><th scope="row">Karyawan</th><td>Wulan J7 · <span class="ref" data-ref="PEG-J7">PEG-J7</span></td></tr>
+<tr><th scope="row">Jabatan</th><td>Otomatis · Operator pemurnian (latihan)</td></tr>
+<tr><th scope="row">Grade</th><td>Otomatis · G2</td></tr>
+<tr><th scope="row">Jenis kontrak</th><td>Waktu tertentu (PKWT)</td></tr>
+<tr><th scope="row">Durasi (bulan)</th><td>12</td></tr>
+<tr><th scope="row">Berlaku sampai</th><td>Otomatis · 31/12/2027</td></tr>
+<tr><th scope="row">Pusat biaya</th><td>Operasional</td></tr>
+<tr><th scope="row">Gaji per bulan (Rp)</th><td>Otomatis · 5.000.000</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-KONTRAK<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-KONTRAK" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Cocokkan Wulan J7, gaji Rp5.000.000 dan grade G2. Ubah awal ke 1 Januari 2027. Periksa akhir 31 Desember 2027 untuk durasi 12 bulan. Ajukan sekali ke HRD.</p>
+<footer><label><input type="checkbox" data-number="10">Langkah selesai</label><span>Lanjut ke <b>HRD</b> →</span></footer></article>
+<article id="l11"><div class="step"><strong>Langkah 11</strong><span>Masuk sebagai <b>HRD</b> <code>hrd</code></span></div><h3>Kontrak kerja <span class="arrow">→</span> <span class="ref" data-ref="J7-KONTRAK">J7-KONTRAK</span> <span class="arrow">→</span> Setujui</h3><table><caption class="sr">Isian langkah 11</caption><tbody>
+<tr><th scope="row">Tanggal tindakan</th><td>01/01/2027</td></tr>
+<tr><th scope="row">Catatan tindakan</th><td>Pilih sesuai tindakan · Setuju</td></tr>
+</tbody></table>
+<p class="result">Gunakan 1 Januari 2027 untuk tindakan awal. Periksa status Disetujui dan penempatan Wulan J7. Hindari membuat penempatan kedua.</p>
+<footer><label><input type="checkbox" data-number="11">Langkah selesai</label><span>Lanjut ke <b>HRGA</b> →</span></footer></article>
+<article id="l12"><div class="step"><strong>Langkah 12</strong><span>Masuk sebagai <b>HRGA</b> <code>hrga</code></span></div><h3>Kepesertaan BPJS <span class="arrow">→</span> Tambah kepesertaan BPJS</h3><table><caption class="sr">Isian langkah 12</caption><tbody>
+<tr><th scope="row">Nomor referensi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-BPJS</span></td></tr>
+<tr><th scope="row">Tanggal efektif</th><td>01/01/2027</td></tr>
+<tr><th scope="row">Karyawan</th><td>Wulan J7 · <span class="ref" data-ref="PEG-J7">PEG-J7</span></td></tr>
+<tr><th scope="row">Nomor kepesertaan</th><td>SIM-J7-KES</td></tr>
+<tr><th scope="row">Program</th><td>Kesehatan</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-BPJS<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-BPJS" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Klik Simpan. Contoh lanjutan. Periksa belum ada periode aktif yang bertumpuk. Simpan lalu cek dokumen. Ini pencatatan internal simulasi.</p>
+<footer><label><input type="checkbox" data-number="12">Langkah selesai</label><span>Lanjut ke <b>HSE</b> →</span></footer></article>
+<article id="l13"><div class="step"><strong>Langkah 13</strong><span>Masuk sebagai <b>HSE</b> <code>hse</code></span></div><h3>Jadwal pelatihan <span class="arrow">→</span> Tambah jadwal pelatihan</h3><table><caption class="sr">Isian langkah 13</caption><tbody>
+<tr><th scope="row">Nomor referensi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-KELAS</span></td></tr>
+<tr><th scope="row">Tanggal efektif</th><td>02/01/2027</td></tr>
+<tr><th scope="row">Nama pelatihan</th><td>Orientasi K3 pabrik (latihan)</td></tr>
+<tr><th scope="row">Jenis pelatihan</th><td>K3</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-KELAS<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-KELAS" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Klik Simpan. Catat referensi jadwal.</p>
+<footer><label><input type="checkbox" data-number="13">Langkah selesai</label></footer></article>
+<article id="l14"><div class="step"><strong>Langkah 14</strong><span>Masuk sebagai <b>HSE</b> <code>hse</code></span></div><h3>Peserta dan sertifikasi <span class="arrow">→</span> Tambah peserta dan sertifikasi</h3><table><caption class="sr">Isian langkah 14</caption><tbody>
+<tr><th scope="row">Nomor referensi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-PESERTA</span></td></tr>
+<tr><th scope="row">Tanggal efektif</th><td>02/01/2027</td></tr>
+<tr><th scope="row">Pelatihan</th><td><span class="ref" data-ref="J7-KELAS">J7-KELAS</span></td></tr>
+<tr><th scope="row">Karyawan</th><td>Wulan J7 · <span class="ref" data-ref="PEG-J7">PEG-J7</span></td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-PESERTA<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-PESERTA" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Simpan peserta. Buka detail <span class="ref" data-ref="J7-PESERTA">J7-PESERTA</span> untuk mencatat hasil.</p>
+<footer><label><input type="checkbox" data-number="14">Langkah selesai</label></footer></article>
+<article id="l15"><div class="step"><strong>Langkah 15</strong><span>Masuk sebagai <b>HSE</b> <code>hse</code></span></div><h3>Peserta dan sertifikasi <span class="arrow">→</span> <span class="ref" data-ref="J7-PESERTA">J7-PESERTA</span> <span class="arrow">→</span> Catat kelulusan</h3><table><caption class="sr">Isian langkah 15</caption><tbody>
+<tr><th scope="row">Tanggal tindakan</th><td>02/01/2027</td></tr>
+<tr><th scope="row">Catatan tindakan</th><td>Lulus orientasi K3</td></tr>
+<tr><th scope="row">Nomor sertifikat</th><td>SIM-K3-J7</td></tr>
+<tr><th scope="row">Berlaku sampai</th><td>02/01/2028</td></tr>
+</tbody></table>
+<p class="result">Simpan dan cek status Lulus. Sertifikat tidak otomatis membuat presensi.</p>
+<footer><label><input type="checkbox" data-number="15">Langkah selesai</label><span>Lanjut ke <b>Gudang</b> →</span></footer></article>
+<div class="paging"><a href="#g1">← Sebelumnya</a><a href="#g3">Pembelian TBS →</a></div></section>
+<section id="g3" tabindex="-1"><p class="eyebrow">Tahap 03 / 10 · Langkah 16–27</p><h2>Beli dan terima 300 kg TBS</h2><p class="desc">Truk pemasok membawa 350 kg neto sebelum potongan. Setelah grading 50 kg, hanya 300 kg yang diterima. Ikuti jalur pemasok saja.</p>
+<article id="l16"><div class="step"><strong>Langkah 16</strong><span>Masuk sebagai <b>Gudang</b> <code>gudang</code></span></div><h3>Permintaan pembelian</h3><table><caption class="sr">Isian langkah 16</caption><tbody>
+<tr><th scope="row">Nomor referensi dokumen</th><td><em>Otomatis</em> <span class="muted">Contoh J7-PR</span></td></tr>
+<tr><th scope="row">Tanggal dokumen</th><td>31/01/2027</td></tr>
+<tr><th scope="row">Dibutuhkan pada</th><td>31/01/2027</td></tr>
+<tr><th scope="row">Anggaran</th><td>Operasional (OPS) Januari 2027</td></tr>
+<tr><th scope="row">Keterangan atau alasan</th><td>Bahan batch J7</td></tr>
+<tr><th scope="row">Barang</th><td>Tandan buah segar (TBS)</td></tr>
+<tr><th scope="row">Kuantitas</th><td>300</td></tr>
+<tr><th scope="row">Harga satuan (Rp)</th><td>Otomatis · Rp3.000</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi dokumen · J7-PR<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-PR" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Estimasi 300 kg × Rp3.000 = Rp900.000. Simpan dan catat nomor permintaan yang dibuat aplikasi untuk Manajemen.</p>
+<footer><label><input type="checkbox" data-number="16">Langkah selesai</label><span>Lanjut ke <b>Manajemen</b> →</span></footer></article>
+<article id="l17"><div class="step"><strong>Langkah 17</strong><span>Masuk sebagai <b>Manajemen</b> <code>manajer</code></span></div><h3>Dokumen pengadaan <span class="arrow">→</span> <span class="ref" data-ref="J7-PR">J7-PR</span></h3><table><caption class="sr">Isian langkah 17</caption><tbody>
+<tr><th scope="row">Keputusan</th><td>Setujui</td></tr>
+<tr><th scope="row">Alasan keputusan atau persetujuan selisih</th><td>Kebutuhan 300 kg dan anggaran sesuai</td></tr>
+</tbody></table>
+<p class="result">Klik Simpan keputusan. Cek Disetujui. Jika data salah, pilih Kembalikan untuk revisi, tulis alasan, lalu minta pembuat memperbaiki nomor yang sama.</p>
+<footer><label><input type="checkbox" data-number="17">Langkah selesai</label><span>Lanjut ke <b>Pengadaan</b> →</span></footer></article>
+<article id="l18"><div class="step"><strong>Langkah 18</strong><span>Masuk sebagai <b>Pengadaan</b> <code>pengadaan</code></span></div><h3>Permintaan penawaran</h3><table><caption class="sr">Isian langkah 18</caption><tbody>
+<tr><th scope="row">Nomor referensi dokumen</th><td><em>Otomatis</em> <span class="muted">Contoh J7-RFQ</span></td></tr>
+<tr><th scope="row">Tanggal dokumen</th><td>31/01/2027</td></tr>
+<tr><th scope="row">Permintaan pembelian sumber</th><td><span class="ref" data-ref="J7-PR">J7-PR</span></td></tr>
+<tr><th scope="row">Keterangan atau alasan</th><td>Minta harga untuk 300 kg TBS</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi dokumen · J7-RFQ<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-RFQ" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Simpan permintaan penawaran. Ini permintaan harga ke pemasok, bukan barang masuk.</p>
+<footer><label><input type="checkbox" data-number="18">Langkah selesai</label></footer></article>
+<article id="l19"><div class="step"><strong>Langkah 19</strong><span>Masuk sebagai <b>Pengadaan</b> <code>pengadaan</code></span></div><h3>Penawaran pemasok</h3><table><caption class="sr">Isian langkah 19</caption><tbody>
+<tr><th scope="row">Nomor referensi dokumen</th><td>J7-QUOTE</td></tr>
+<tr><th scope="row">Tanggal dokumen</th><td>31/01/2027</td></tr>
+<tr><th scope="row">Permintaan penawaran sumber</th><td><span class="ref" data-ref="J7-RFQ">J7-RFQ</span></td></tr>
+<tr><th scope="row">Pemasok</th><td>Pemasok Demo A (V001)</td></tr>
+<tr><th scope="row">Keterangan atau alasan</th><td>Harga Rp3000 per kg</td></tr>
+<tr><th scope="row">Baris sumber</th><td>Baris TBS dari <span class="ref" data-ref="J7-PR">J7-PR</span></td></tr>
+<tr><th scope="row">Kuantitas</th><td>300</td></tr>
+<tr><th scope="row">Harga satuan (Rp)</th><td>Otomatis · Rp3.000</td></tr>
+</tbody></table>
+<p class="result">Simpan penawaran pemasok. Pastikan satu baris saja. Jika sumber kosong, periksa apakah RFQ sudah merujuk PR yang benar.</p>
+<footer><label><input type="checkbox" data-number="19">Langkah selesai</label></footer></article>
+<article id="l20"><div class="step"><strong>Langkah 20</strong><span>Masuk sebagai <b>Pengadaan</b> <code>pengadaan</code></span></div><h3>Pesanan pembelian</h3><table><caption class="sr">Isian langkah 20</caption><tbody>
+<tr><th scope="row">Nomor referensi dokumen</th><td><em>Otomatis</em> <span class="muted">Contoh J7-PO</span></td></tr>
+<tr><th scope="row">Tanggal dokumen</th><td>31/01/2027</td></tr>
+<tr><th scope="row">Penawaran pemasok sumber</th><td>J7-QUOTE</td></tr>
+<tr><th scope="row">Tanggal kirim yang diminta</th><td>31/01/2027</td></tr>
+<tr><th scope="row">Lokasi penerimaan</th><td>Gudang utama (GD01)</td></tr>
+<tr><th scope="row">Alasan pemilihan dan termin</th><td>Harga cocok, pembayaran paling lambat 10 Februari</td></tr>
+<tr><th scope="row">Baris sumber</th><td>Baris TBS dari J7-QUOTE</td></tr>
+<tr><th scope="row">Kuantitas</th><td>300</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi dokumen · J7-PO<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-PO" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Simpan pesanan pembelian. Harga mengikuti penawaran. Periksa total Rp900.000.</p>
+<footer><label><input type="checkbox" data-number="20">Langkah selesai</label><span>Lanjut ke <b>Manajemen</b> →</span></footer></article>
+<article id="l21"><div class="step"><strong>Langkah 21</strong><span>Masuk sebagai <b>Manajemen</b> <code>manajer</code></span></div><h3>Dokumen pengadaan <span class="arrow">→</span> <span class="ref" data-ref="J7-PO">J7-PO</span></h3><table><caption class="sr">Isian langkah 21</caption><tbody>
+<tr><th scope="row">Keputusan</th><td>Setujui</td></tr>
+<tr><th scope="row">Alasan keputusan atau persetujuan selisih</th><td>Harga dan jumlah sesuai penawaran</td></tr>
+</tbody></table>
+<p class="result">Klik Simpan keputusan. Cek Disetujui. Jika data salah, pilih Kembalikan untuk revisi, tulis alasan, lalu minta pembuat memperbaiki nomor yang sama.</p>
+<footer><label><input type="checkbox" data-number="21">Langkah selesai</label><span>Lanjut ke <b>Pengadaan</b> →</span></footer></article>
+<article id="l22"><div class="step"><strong>Langkah 22</strong><span>Masuk sebagai <b>Pengadaan</b> <code>pengadaan</code></span></div><h3>Dokumen pengadaan <span class="arrow">→</span> <span class="ref" data-ref="J7-PO">J7-PO</span></h3><table><caption class="sr">Isian langkah 22</caption><tbody>
+<tr><th scope="row">Tindakan</th><td>Catat pengiriman pesanan (PO)</td></tr>
+</tbody></table>
+<p class="result">Cek status Dikirim. Jika masih Disetujui, PO belum masuk pilihan penerimaan. Ini pengiriman pesanan kepada pemasok, barang belum dicatat masuk.</p>
+<footer><label><input type="checkbox" data-number="22">Langkah selesai</label><span>Lanjut ke <b>QC</b> →</span></footer></article>
+<article id="l23"><div class="step"><strong>Langkah 23</strong><span>Masuk sebagai <b>QC</b> <code>qc</code></span></div><h3>Timbang TBS <span class="arrow">→</span> Catat timbang dan grading</h3><table><caption class="sr">Isian langkah 23</caption><tbody>
+<tr><th scope="row">Nomor tiket</th><td><em>Otomatis</em> <span class="muted">Contoh J7-TIMBANG</span></td></tr>
+<tr><th scope="row">Tanggal transaksi</th><td>31/01/2027</td></tr>
+<tr><th scope="row">Jam timbang</th><td>08:00</td></tr>
+<tr><th scope="row">Sumber TBS</th><td>Pembelian pemasok</td></tr>
+<tr><th scope="row">Pemasok untuk pembelian</th><td>Pemasok Demo A</td></tr>
+<tr><th scope="row">Asal kebun atau pemasok</th><td>Kebun pemasok demo</td></tr>
+<tr><th scope="row">Nomor kendaraan</th><td>Truk latihan 03</td></tr>
+<tr><th scope="row">Sopir</th><td>Petugas demo</td></tr>
+<tr><th scope="row">Bruto (kg)</th><td>1450</td></tr>
+<tr><th scope="row">Tara (kg)</th><td>1100</td></tr>
+<tr><th scope="row">Jumlah janjang</th><td>20</td></tr>
+<tr><th scope="row">Buah mentah (kg)</th><td>20</td></tr>
+<tr><th scope="row">Potongan lain, di luar buah mentah (kg)</th><td>30</td></tr>
+<tr><th scope="row">Keputusan</th><td>Terima</td></tr>
+<tr><th scope="row">Hasil grading atau alasan penolakan</th><td>Buah diterima setelah potongan 50 kg</td></tr>
+<tr><th scope="row">Bukti pengembalian jika ditolak</th><td>Biarkan kosong</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor tiket · J7-TIMBANG<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-TIMBANG" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Cek neto 1.450 − 1.100 = 350 kg. Buah mentah 20 kg ditambah potongan lain 30 kg menghasilkan berat diterima 300 kg. Simpan satu tiket saja.</p>
+<footer><label><input type="checkbox" data-number="23">Langkah selesai</label><span>Lanjut ke <b>Gudang</b> →</span></footer></article>
+<article id="l24"><div class="step"><strong>Langkah 24</strong><span>Masuk sebagai <b>Gudang</b> <code>gudang</code></span></div><h3>Penerimaan barang</h3><table><caption class="sr">Isian langkah 24</caption><tbody>
+<tr><th scope="row">Nomor referensi dokumen</th><td><em>Otomatis</em> <span class="muted">Contoh J7-BPB</span></td></tr>
+<tr><th scope="row">Tanggal dokumen</th><td>31/01/2027</td></tr>
+<tr><th scope="row">Pesanan pembelian sumber</th><td><span class="ref" data-ref="J7-PO">J7-PO</span></td></tr>
+<tr><th scope="row">Baris pesanan pembelian (PO)</th><td>TBS 300 kg</td></tr>
+<tr><th scope="row">Lot gudang</th><td><em>Otomatis</em> <span class="muted">Contoh J7-TBS</span></td></tr>
+<tr><th scope="row">Bukti penerimaan asal untuk barang yang ditahan</th><td>Biarkan kosong</td></tr>
+<tr><th scope="row">Tiket grading untuk TBS</th><td><span class="ref" data-ref="J7-TIMBANG">J7-TIMBANG</span></td></tr>
+<tr><th scope="row">Diterima</th><td>300</td></tr>
+<tr><th scope="row">Ditahan</th><td>0</td></tr>
+<tr><th scope="row">Ditolak</th><td>0</td></tr>
+<tr><th scope="row">Keterangan atau alasan</th><td>Sesuai hasil timbang</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi dokumen · J7-BPB<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-BPB" placeholder="Tempel nomor dari aplikasi"></label><label>Lot gudang · J7-TBS<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-TBS" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Simpan penerimaan. Buka detail bukti terima, pilih Konfirmasi posting. Cek Stok → Saldo per lot, 300 kg senilai Rp900.000. Catat lot baru untuk Produksi.</p>
+<footer><label><input type="checkbox" data-number="24">Langkah selesai</label><span>Lanjut ke <b>Akuntansi</b> →</span></footer></article>
+<article id="l25"><div class="step"><strong>Langkah 25</strong><span>Masuk sebagai <b>Akuntansi</b> <code>akuntansi</code></span></div><h3>Invoice pemasok</h3><table><caption class="sr">Isian langkah 25</caption><tbody>
+<tr><th scope="row">Nomor referensi dokumen</th><td>J7-INV</td></tr>
+<tr><th scope="row">Tanggal dokumen</th><td>31/01/2027</td></tr>
+<tr><th scope="row">Pemasok</th><td>Pemasok Demo A</td></tr>
+<tr><th scope="row">Jatuh tempo</th><td>10/02/2027</td></tr>
+<tr><th scope="row">Keterangan atau alasan</th><td>PO dan BPB cocok</td></tr>
+<tr><th scope="row">Bukti penerimaan barang (BPB) untuk ditagih</th><td><span class="ref" data-ref="J7-BPB">J7-BPB</span></td></tr>
+<tr><th scope="row">Kuantitas</th><td>300</td></tr>
+<tr><th scope="row">Harga satuan (Rp)</th><td>Otomatis · Rp3.000</td></tr>
+<tr><th scope="row">Pajak masukan baris (Rp)</th><td>0</td></tr>
+</tbody></table>
+<p class="result">Pilih bukti 300 kg. Pajak pembelian Rp0 untuk skenario ini. Pajak penjualan nanti dihitung sendiri oleh aplikasi.</p>
+<footer><label><input type="checkbox" data-number="25">Langkah selesai</label><span>Lanjut ke <b>Manajemen</b> →</span></footer></article>
+<article id="l26"><div class="step"><strong>Langkah 26</strong><span>Masuk sebagai <b>Manajemen</b> <code>manajer</code></span></div><h3>Dokumen pengadaan <span class="arrow">→</span> J7-INV</h3><table><caption class="sr">Isian langkah 26</caption><tbody>
+<tr><th scope="row">Keputusan</th><td>Setujui</td></tr>
+<tr><th scope="row">Alasan keputusan atau persetujuan selisih</th><td>Harga, pajak simulasi dan jumlah sesuai BPB</td></tr>
+<tr><th scope="row">Persetujuan selisih harga atau pajak</th><td>Tidak ada selisih atau pajak</td></tr>
+</tbody></table>
+<p class="result">Klik Simpan keputusan. Cek Disetujui. Jika data salah, pilih Kembalikan untuk revisi, tulis alasan, lalu minta pembuat memperbaiki nomor yang sama.</p>
+<footer><label><input type="checkbox" data-number="26">Langkah selesai</label><span>Lanjut ke <b>Akuntansi</b> →</span></footer></article>
+<article id="l27"><div class="step"><strong>Langkah 27</strong><span>Masuk sebagai <b>Akuntansi</b> <code>akuntansi</code></span></div><h3>Dokumen pengadaan <span class="arrow">→</span> J7-INV</h3><table><caption class="sr">Isian langkah 27</caption><tbody>
+<tr><th scope="row">Tindakan</th><td>Konfirmasi posting</td></tr>
+</tbody></table>
+<p class="result">Cek Utang pemasok Rp900.000. Invoice tidak menambah stok lagi. Tunda pembayaran sampai hasil penjualan diterima di tahap 9.</p>
+<footer><label><input type="checkbox" data-number="27">Langkah selesai</label><span>Lanjut ke <b>Produksi</b> →</span></footer></article>
+<div class="paging"><a href="#g2">← Sebelumnya</a><a href="#g4">Pengolahan batch →</a></div></section>
+<section id="g4" tabindex="-1"><p class="eyebrow">Tahap 04 / 10 · Langkah 28–29</p><h2>Buka batch dan olah bahan</h2><p class="desc">Satu lot, satu batch, dua hasil. Jangan membuka batch kedua saat melihat status Draf.</p>
+<article id="l28"><div class="step"><strong>Langkah 28</strong><span>Masuk sebagai <b>Produksi</b> <code>produksi</code></span></div><h3>Pengolahan batch <span class="arrow">→</span> Buka batch</h3><table><caption class="sr">Isian langkah 28</caption><tbody>
+<tr><th scope="row">Nomor batch</th><td><em>Otomatis</em> <span class="muted">Contoh J7-OLAH</span></td></tr>
+<tr><th scope="row">Tanggal transaksi</th><td>31/01/2027</td></tr>
+<tr><th scope="row">Pusat biaya</th><td>Operasional</td></tr>
+<tr><th scope="row">Shift</th><td>Pagi</td></tr>
+<tr><th scope="row">Durasi kerja (menit)</th><td>120</td></tr>
+<tr><th scope="row">Waktu henti mesin (menit)</th><td>0</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor batch · J7-OLAH<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-OLAH" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Klik Simpan. Draf berarti sudah terbuka. Bila <span class="ref" data-ref="J7-OLAH">J7-OLAH</span> sudah ada, lanjut ke langkah berikut. Tidak ada persetujuan untuk membuka draf.</p>
+<footer><label><input type="checkbox" data-number="28">Langkah selesai</label></footer></article>
+<article id="l29"><div class="step"><strong>Langkah 29</strong><span>Masuk sebagai <b>Produksi</b> <code>produksi</code></span></div><h3>Pengolahan batch <span class="arrow">→</span> Catat pemakaian dan hasil</h3><table><caption class="sr">Isian langkah 29</caption><tbody>
+<tr><th scope="row">Referensi transaksi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-PROSES</span></td></tr>
+<tr><th scope="row">Batch</th><td><span class="ref" data-ref="J7-OLAH">J7-OLAH</span></td></tr>
+<tr><th scope="row">Lot bahan 1</th><td>TBS · <span class="ref" data-ref="J7-TBS">J7-TBS</span> · GD01 · 300</td></tr>
+<tr><th scope="row">Kuantitas bahan 1 (satuan stok)</th><td>300</td></tr>
+<tr><th scope="row">Hasil CPO (kg)</th><td>63</td></tr>
+<tr><th scope="row">Hasil PK (kg)</th><td>15</td></tr>
+<tr><th scope="row">Alasan jika hasil nol</th><td>Biarkan kosong</td></tr>
+<tr><th scope="row">Overhead sementara (Rp)</th><td>0</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Referensi transaksi · J7-PROSES<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-PROSES" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Atur Jumlah lot yang dipakai menjadi 1. Pilih batch Draf. Jika lot kosong, Gudang harus memposting <span class="ref" data-ref="J7-BPB">J7-BPB</span>. Muat ulang akun Produksi. Klik Simpan sekali. Cek Sudah diolah, bahan tersisa 0 kg dan dua hasil di karantina. Catat kedua nomor lot. Tunda pengajuan biaya sampai gaji diposting.</p>
+<footer><label><input type="checkbox" data-number="29">Langkah selesai</label><span>Lanjut ke <b>Mandor</b> →</span></footer></article>
+<div class="paging"><a href="#g3">← Sebelumnya</a><a href="#g5">Presensi dan gaji →</a></div></section>
+<section id="g5" tabindex="-1"><p class="eyebrow">Tahap 05 / 10 · Langkah 30–37</p><h2>Hubungkan gaji Wulan ke batch</h2><p class="desc">Gunakan satu kehadiran Wulan J7 dalam simulasi ini. Gaji bulanan penuh digunakan untuk menguji aplikasi. Dalam operasi nyata, lengkapi seluruh presensi dahulu.</p>
+<article id="l30"><div class="step"><strong>Langkah 30</strong><span>Masuk sebagai <b>Mandor</b> <code>mandor</code></span></div><h3>Catat panen <span class="arrow">→</span> Presensi dan panen harian</h3><table><caption class="sr">Isian langkah 30</caption><tbody>
+<tr><th scope="row">Nomor referensi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-HARI</span></td></tr>
+<tr><th scope="row">Tanggal</th><td>31/01/2027</td></tr>
+<tr><th scope="row">Karyawan</th><td>Wulan J7 · <span class="ref" data-ref="PEG-J7">PEG-J7</span></td></tr>
+<tr><th scope="row">Hasil panen TBS (kg)</th><td>0</td></tr>
+<tr><th scope="row">Jam lembur</th><td>0</td></tr>
+<tr><th scope="row">Referensi batch produksi</th><td><span class="ref" data-ref="J7-OLAH">J7-OLAH</span></td></tr>
+<tr><th scope="row">Catatan</th><td>Membantu pengolahan selama 2 jam</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-HARI<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-HARI" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Simpan. Nol karena bahan berasal dari pemasok. Jangan masukkan 300 kg lagi. Nomor batch di catatan ini tidak otomatis mengalokasikan gaji.</p>
+<footer><label><input type="checkbox" data-number="30">Langkah selesai</label><span>Lanjut ke <b>HRD</b> →</span></footer></article>
+<article id="l31"><div class="step"><strong>Langkah 31</strong><span>Masuk sebagai <b>HRD</b> <code>hrd</code></span></div><h3>Presensi dan panen harian <span class="arrow">→</span> <span class="ref" data-ref="J7-HARI">J7-HARI</span> <span class="arrow">→</span> Setujui</h3><table><caption class="sr">Isian langkah 31</caption><tbody>
+<tr><th scope="row">Tanggal tindakan</th><td>31/01/2027</td></tr>
+<tr><th scope="row">Catatan tindakan</th><td>Kehadiran operator sudah sesuai</td></tr>
+</tbody></table>
+<p class="result">Cek Wulan J7 di Presensi terbaru. HRGA tidak perlu mencatat hadir kedua kali. Pastikan semua pegawai aktif Januari sudah tercatat.</p>
+<footer><label><input type="checkbox" data-number="31">Langkah selesai</label></footer></article>
+<article id="l32"><div class="step"><strong>Langkah 32</strong><span>Masuk sebagai <b>HRD</b> <code>hrd</code></span></div><h3>Karyawan dan presensi <span class="arrow">→</span> Validasi dan tutup presensi</h3><table><caption class="sr">Isian langkah 32</caption><tbody>
+<tr><th scope="row">Periode</th><td>2027-01</td></tr>
+<tr><th scope="row">Catatan validasi kelengkapan</th><td>Rekap Wulan dan seluruh pegawai aktif lengkap</td></tr>
+</tbody></table>
+<p class="result">Hanya di ruang Latihan J7, setelah kehadiran Wulan J7 disetujui. Pastikan tidak ada kontrak, cuti atau catatan lapangan tertunda. Klik Tutup presensi dan cek Waktu tutup. Periode akuntansi tetap terbuka.</p>
+<footer><label><input type="checkbox" data-number="32">Langkah selesai</label></footer></article>
+<article id="l33"><div class="step"><strong>Langkah 33</strong><span>Masuk sebagai <b>HRD</b> <code>hrd</code></span></div><h3>Payroll dan riwayat <span class="arrow">→</span> Buat run payroll</h3><table><caption class="sr">Isian langkah 33</caption><tbody>
+<tr><th scope="row">Jenis periode</th><td>Reguler</td></tr>
+<tr><th scope="row">Tanggal posting</th><td>31/01/2027</td></tr>
+</tbody></table>
+<p class="result">Klik Simpan lalu buka rincian Januari 2027. Jika draf sudah tersedia, buka draf yang sama. Jangan memakai run Desember.</p>
+<footer><label><input type="checkbox" data-number="33">Langkah selesai</label></footer></article>
+<article id="l34"><div class="step"><strong>Langkah 34</strong><span>Masuk sebagai <b>HRD</b> <code>hrd</code></span></div><h3>Hitung atau revisi komponen karyawan</h3><table><caption class="sr">Isian langkah 34</caption><tbody>
+<tr><th scope="row">Karyawan</th><td><span class="ref" data-ref="PEG-J7">PEG-J7</span> · Wulan J7</td></tr>
+<tr><th scope="row">Tunjangan</th><td>0</td></tr>
+<tr><th scope="row">Potongan terverifikasi</th><td>Rp100.000</td></tr>
+<tr><th scope="row">Pusat biaya</th><td>Operasional</td></tr>
+<tr><th scope="row">Pembebanan gaji</th><td>Bagi ke beberapa kategori</td></tr>
+<tr><th scope="row">Batch tenaga kerja</th><td><span class="ref" data-ref="J7-OLAH">J7-OLAH</span></td></tr>
+<tr><th scope="row">Jam untuk batch</th><td>2</td></tr>
+<tr><th scope="row">Alokasi batch</th><td>Rp30.000</td></tr>
+<tr><th scope="row">Alokasi overhead (Rp)</th><td>Rp4.970.000</td></tr>
+<tr><th scope="row">Alokasi administrasi</th><td>0</td></tr>
+<tr><th scope="row">Dasar komponen dan potongan</th><td>2 jam × Rp15.000. Sisa biaya tidak langsung. Potongan simulasi.</td></tr>
+</tbody></table>
+<p class="result">Cek sisa alokasi Rp0 lalu simpan. Total alokasi harus sama dengan bruto Rp5.000.000. Jangan memasukkan Rp30.000 lagi di overhead produksi. Gaji bersih Rp4.900.000.</p>
+<footer><label><input type="checkbox" data-number="34">Langkah selesai</label><span>Lanjut ke <b>Finance</b> →</span></footer></article>
+<article id="l35"><div class="step"><strong>Langkah 35</strong><span>Masuk sebagai <b>Finance</b> <code>finance</code></span></div><h3>Verifikasi payroll <span class="arrow">→</span> Reguler Januari <span class="arrow">→</span> Verifikasi komponen dan alokasi</h3><table><caption class="sr">Isian langkah 35</caption><tbody>
+<tr><th scope="row">Catatan verifikasi</th><td>Satu slip Wulan sesuai alokasi</td></tr>
+</tbody></table>
+<p class="result">Verifikasi setelah mencocokkan dua alokasi dan potongan.</p>
+<footer><label><input type="checkbox" data-number="35">Langkah selesai</label><span>Lanjut ke <b>Manajemen</b> →</span></footer></article>
+<article id="l36"><div class="step"><strong>Langkah 36</strong><span>Masuk sebagai <b>Manajemen</b> <code>manajer</code></span></div><h3>Payroll dan riwayat <span class="arrow">→</span> Reguler Januari <span class="arrow">→</span> Setujui payroll</h3><table><caption class="sr">Isian langkah 36</caption><tbody>
+<tr><th scope="row">Catatan persetujuan</th><td>Setuju bruto 5000000</td></tr>
+</tbody></table>
+<p class="result">Setujui setelah verifikasi Finance.</p>
+<footer><label><input type="checkbox" data-number="36">Langkah selesai</label><span>Lanjut ke <b>Finance</b> →</span></footer></article>
+<article id="l37"><div class="step"><strong>Langkah 37</strong><span>Masuk sebagai <b>Finance</b> <code>finance</code></span></div><h3>Verifikasi payroll <span class="arrow">→</span> proses disetujui <span class="arrow">→</span> Posting payroll</h3><table><caption class="sr">Isian langkah 37</caption><tbody>
+<tr><th scope="row">Tindakan</th><td>Konfirmasi posting payroll</td></tr>
+</tbody></table>
+<p class="result">Posting satu kali. Cek slip Wulan dan utang Rp4.900.000. Pembayaran gaji belum dilakukan.</p>
+<footer><label><input type="checkbox" data-number="37">Langkah selesai</label><span>Lanjut ke <b>Produksi</b> →</span></footer></article>
+<div class="paging"><a href="#g4">← Sebelumnya</a><a href="#g6">Biaya dan rilis QC →</a></div></section>
+<section id="g6" tabindex="-1"><p class="eyebrow">Tahap 06 / 10 · Langkah 38–44</p><h2>Finalkan biaya dan rilis hasil</h2><p class="desc">Biaya bahan Rp900.000 ditambah tenaga kerja langsung Rp30.000. Kedua keluaran masih dikarantina sampai QC merilisnya.</p>
+<article id="l38"><div class="step"><strong>Langkah 38</strong><span>Masuk sebagai <b>Produksi</b> <code>produksi</code></span></div><h3>Tinjauan biaya <span class="arrow">→</span> Ajukan biaya final</h3><table><caption class="sr">Isian langkah 38</caption><tbody>
+<tr><th scope="row">Referensi transaksi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-AJUKAN-HPP</span></td></tr>
+<tr><th scope="row">Tanggal transaksi</th><td>31/01/2027</td></tr>
+<tr><th scope="row">Batch</th><td><span class="ref" data-ref="J7-OLAH">J7-OLAH</span></td></tr>
+<tr><th scope="row">Overhead final (Rp)</th><td>0</td></tr>
+<tr><th scope="row">Dasar alokasi biaya</th><td>Pembebanan mengikuti hasil batch J7</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Referensi transaksi · J7-AJUKAN-HPP<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-AJUKAN-HPP" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Periksa alokasi <span class="ref" data-ref="J7-OLAH">J7-OLAH</span> dari payroll terposting. Ajukan biaya Rp930.000. Jika tenaga kerja masih nol, hentikan dan cek tanggal posting serta alokasi.</p>
+<footer><label><input type="checkbox" data-number="38">Langkah selesai</label><span>Lanjut ke <b>Manajemen</b> →</span></footer></article>
+<article id="l39"><div class="step"><strong>Langkah 39</strong><span>Masuk sebagai <b>Manajemen</b> <code>manajer</code></span></div><h3>Tinjauan biaya <span class="arrow">→</span> Setujui laporan</h3><table><caption class="sr">Isian langkah 39</caption><tbody>
+<tr><th scope="row">Referensi transaksi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-SETUJUI-HPP</span></td></tr>
+<tr><th scope="row">Tanggal transaksi</th><td>31/01/2027</td></tr>
+<tr><th scope="row">Batch</th><td><span class="ref" data-ref="J7-OLAH">J7-OLAH</span></td></tr>
+<tr><th scope="row">Catatan tinjauan</th><td>Sesuai bahan dan hasil batch</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Referensi transaksi · J7-SETUJUI-HPP<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-SETUJUI-HPP" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Periksa bahan Rp900.000, tenaga kerja Rp30.000 dan overhead tambahan Rp0. Pilih Setujui laporan.</p>
+<footer><label><input type="checkbox" data-number="39">Langkah selesai</label><span>Lanjut ke <b>Akuntansi</b> →</span></footer></article>
+<article id="l40"><div class="step"><strong>Langkah 40</strong><span>Masuk sebagai <b>Akuntansi</b> <code>akuntansi</code></span></div><h3>Tinjauan biaya <span class="arrow">→</span> Pratinjau jurnal biaya</h3><table><caption class="sr">Isian langkah 40</caption><tbody>
+<tr><th scope="row">Tanggal transaksi</th><td>31/01/2027</td></tr>
+<tr><th scope="row">Batch</th><td><span class="ref" data-ref="J7-OLAH">J7-OLAH</span></td></tr>
+</tbody></table>
+<p class="result">Klik Simpan. Periksa pratinjau. Debit dan kredit harus seimbang. Pratinjau belum membukukan biaya.</p>
+<footer><label><input type="checkbox" data-number="40">Langkah selesai</label></footer></article>
+<article id="l41"><div class="step"><strong>Langkah 41</strong><span>Masuk sebagai <b>Akuntansi</b> <code>akuntansi</code></span></div><h3>Tinjauan biaya <span class="arrow">→</span> Posting biaya final</h3><table><caption class="sr">Isian langkah 41</caption><tbody>
+<tr><th scope="row">Referensi transaksi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-FINAL-HPP</span></td></tr>
+<tr><th scope="row">Tanggal transaksi</th><td>31/01/2027</td></tr>
+<tr><th scope="row">Batch</th><td><span class="ref" data-ref="J7-OLAH">J7-OLAH</span></td></tr>
+<tr><th scope="row">Catatan posting</th><td>Pratinjau dan dokumen sesuai</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Referensi transaksi · J7-FINAL-HPP<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-FINAL-HPP" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Klik Simpan. Lihat Buku besar dan status final. Persetujuan biaya tidak melepaskan barang dari karantina.</p>
+<footer><label><input type="checkbox" data-number="41">Langkah selesai</label><span>Lanjut ke <b>QC</b> →</span></footer></article>
+<article id="l42"><div class="step"><strong>Langkah 42</strong><span>Masuk sebagai <b>QC</b> <code>qc</code></span></div><h3>Pemeriksaan mutu <span class="arrow">→</span> Catat uji dan disposisi</h3><table><caption class="sr">Isian langkah 42</caption><tbody>
+<tr><th scope="row">Referensi transaksi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-QC-CPO</span></td></tr>
+<tr><th scope="row">Tanggal transaksi</th><td>31/01/2027</td></tr>
+<tr><th scope="row">Lot karantina</th><td>CPO dari <span class="ref" data-ref="J7-OLAH">J7-OLAH</span>, 63 kg</td></tr>
+<tr><th scope="row">Parameter uji</th><td>Mutu produk</td></tr>
+<tr><th scope="row">Hasil dan satuan</th><td>Lulus</td></tr>
+<tr><th scope="row">Grade hasil</th><td>A</td></tr>
+<tr><th scope="row">Jumlah disposisi (kg)</th><td>63</td></tr>
+<tr><th scope="row">Disposisi</th><td>Rilis</td></tr>
+<tr><th scope="row">Gudang tujuan untuk rilis atau turun mutu</th><td>Gudang utama</td></tr>
+<tr><th scope="row">Dasar keputusan QC</th><td>Hasil uji latihan sesuai grade A</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Referensi transaksi · J7-QC-CPO<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-QC-CPO" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Klik Simpan. Catat nomor lot rilis CPO yang dibuat sistem. Ini bukan nomor lot buah <span class="ref" data-ref="J7-TBS">J7-TBS</span>.</p>
+<footer><label><input type="checkbox" data-number="42">Langkah selesai</label></footer></article>
+<article id="l43"><div class="step"><strong>Langkah 43</strong><span>Masuk sebagai <b>QC</b> <code>qc</code></span></div><h3>Pemeriksaan mutu <span class="arrow">→</span> Catat uji dan disposisi</h3><table><caption class="sr">Isian langkah 43</caption><tbody>
+<tr><th scope="row">Referensi transaksi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-QC-PK</span></td></tr>
+<tr><th scope="row">Tanggal transaksi</th><td>31/01/2027</td></tr>
+<tr><th scope="row">Lot karantina</th><td>PK dari <span class="ref" data-ref="J7-OLAH">J7-OLAH</span>, 15 kg</td></tr>
+<tr><th scope="row">Parameter uji</th><td>Mutu produk</td></tr>
+<tr><th scope="row">Hasil dan satuan</th><td>Lulus</td></tr>
+<tr><th scope="row">Grade hasil</th><td>A</td></tr>
+<tr><th scope="row">Jumlah disposisi (kg)</th><td>15</td></tr>
+<tr><th scope="row">Disposisi</th><td>Rilis</td></tr>
+<tr><th scope="row">Gudang tujuan untuk rilis atau turun mutu</th><td>Gudang utama</td></tr>
+<tr><th scope="row">Dasar keputusan QC</th><td>Hasil uji latihan sesuai grade A</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Referensi transaksi · J7-QC-PK<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-QC-PK" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Klik Simpan. Catat lot rilis PK. Di Riwayat produksi dan QC cocokkan kode transaksi, produk, lot karantina dan lot hasil QC.</p>
+<footer><label><input type="checkbox" data-number="43">Langkah selesai</label><span>Lanjut ke <b>Gudang</b> →</span></footer></article>
+<article id="l44"><div class="step"><strong>Langkah 44</strong><span>Masuk sebagai <b>Gudang</b> <code>gudang</code></span></div><h3>Stok <span class="arrow">→</span> Saldo per lot</h3><table><caption class="sr">Isian langkah 44</caption><tbody>
+<tr><th scope="row">Lokasi</th><td>GD01</td></tr>
+<tr><th scope="row">Cari</th><td>Dua lot rilis yang baru dicatat</td></tr>
+</tbody></table>
+<p class="result">Jika ada beberapa lot grade A, gunakan nomor lot hasil tadi. Jangan asal memilih lot paling atas. Hanya jumlah bebas dapat dicadangkan.</p>
+<footer><label><input type="checkbox" data-number="44">Langkah selesai</label><span>Lanjut ke <b>Manajemen</b> →</span></footer></article>
+<div class="paging"><a href="#g5">← Sebelumnya</a><a href="#g7">Penjualan CPO →</a></div></section>
+<section id="g7" tabindex="-1"><p class="eyebrow">Tahap 07 / 10 · Langkah 45–56</p><h2>Jual CPO dengan uang muka</h2><p class="desc">Kendali CPO berpindah saat serah terima. Pelanggan membayar 30% sebelum barang dikirim. Nilai barang Rp1.008.000, pajak Rp151.200 dan total Rp1.159.200.</p>
+<article id="l45"><div class="step"><strong>Langkah 45</strong><span>Masuk sebagai <b>Manajemen</b> <code>manajer</code></span></div><h3>Pesanan pelanggan <span class="arrow">→</span> Daftarkan pelanggan</h3><table><caption class="sr">Isian langkah 45</caption><tbody>
+<tr><th scope="row">Nomor referensi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-PELANGGAN</span></td></tr>
+<tr><th scope="row">Tanggal transaksi</th><td>31/01/2027 · otomatis</td></tr>
+<tr><th scope="row">Nama pelanggan</th><td>PT Rimba Latihan J7</td></tr>
+<tr><th scope="row">Limit kredit (Rp)</th><td>Rp10.000.000</td></tr>
+<tr><th scope="row">Rekening tujuan pelanggan</th><td>REK-RIMBA-J7</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-PELANGGAN<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-PELANGGAN" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Simpan pelanggan PT Rimba Latihan J7 satu kali. Rekening tujuan pelanggan berbeda dari rekening Bank Rimba J7 milik perusahaan.</p>
+<footer><label><input type="checkbox" data-number="45">Langkah selesai</label><span>Lanjut ke <b>Sales</b> →</span></footer></article>
+<article id="l46"><div class="step"><strong>Langkah 46</strong><span>Masuk sebagai <b>Sales</b> <code>sales</code></span></div><h3>Pesanan pelanggan <span class="arrow">→</span> Catat versi kontrak</h3><table><caption class="sr">Isian langkah 46</caption><tbody>
+<tr><th scope="row">Nomor referensi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-KONTRAK-CPO</span></td></tr>
+<tr><th scope="row">Tanggal transaksi</th><td>31/01/2027 · otomatis</td></tr>
+<tr><th scope="row">Pelanggan</th><td>PT Rimba Latihan J7</td></tr>
+<tr><th scope="row">Versi kontrak</th><td>Versi 1 · Kontrak baru</td></tr>
+<tr><th scope="row">Produk</th><td>CPO</td></tr>
+<tr><th scope="row">Harga per kg (Rp)</th><td>Otomatis · Rp16.000</td></tr>
+<tr><th scope="row">Pajak kontrak (%)</th><td>Otomatis · 15%</td></tr>
+<tr><th scope="row">Grade mutu</th><td>A</td></tr>
+<tr><th scope="row">Kendali berpindah saat</th><td>Serah terima pelanggan</td></tr>
+<tr><th scope="row">Hak tagih</th><td>Tanpa syarat</td></tr>
+<tr><th scope="row">Kota penyerahan</th><td>Palembang (opsional)</td></tr>
+<tr><th scope="row">Termin (hari)</th><td>10</td></tr>
+<tr><th scope="row">Ketentuan uang muka</th><td>30% dari total termasuk pajak</td></tr>
+<tr><th scope="row">Simulasi jumlah (kg)</th><td>63</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-KONTRAK-CPO<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-KONTRAK-CPO" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Pilih 30% dari total termasuk pajak. Simulasi 63 kg menampilkan Rp1.159.200 dengan uang muka Rp347.760. Simpan versi 1.</p>
+<footer><label><input type="checkbox" data-number="46">Langkah selesai</label></footer></article>
+<article id="l47"><div class="step"><strong>Langkah 47</strong><span>Masuk sebagai <b>Sales</b> <code>sales</code></span></div><h3>Pesanan pelanggan <span class="arrow">→</span> Buat pesanan penjualan</h3><table><caption class="sr">Isian langkah 47</caption><tbody>
+<tr><th scope="row">Nomor referensi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-SO-CPO</span></td></tr>
+<tr><th scope="row">Tanggal transaksi</th><td>31/01/2027 · otomatis</td></tr>
+<tr><th scope="row">Kontrak 1</th><td><span class="ref" data-ref="J7-KONTRAK-CPO">J7-KONTRAK-CPO</span> versi 1</td></tr>
+<tr><th scope="row">Jumlah baris 1 (kg)</th><td>63</td></tr>
+<tr><th scope="row">Penawaran baris 1</th><td>Biarkan kosong</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-SO-CPO<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-SO-CPO" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Pilih kontrak versi 1 untuk produk ini. Isi satu baris pesanan. Cek total lalu simpan dan lanjutkan ke Manajemen.</p>
+<footer><label><input type="checkbox" data-number="47">Langkah selesai</label><span>Lanjut ke <b>Manajemen</b> →</span></footer></article>
+<article id="l48"><div class="step"><strong>Langkah 48</strong><span>Masuk sebagai <b>Manajemen</b> <code>manajer</code></span></div><h3>Pesanan pelanggan <span class="arrow">→</span> Setujui pesanan</h3><table><caption class="sr">Isian langkah 48</caption><tbody>
+<tr><th scope="row">Nomor referensi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-SETUJUI-CPO</span></td></tr>
+<tr><th scope="row">Tanggal transaksi</th><td>31/01/2027 · otomatis</td></tr>
+<tr><th scope="row">Pesanan penjualan</th><td><span class="ref" data-ref="J7-SO-CPO">J7-SO-CPO</span></td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-SETUJUI-CPO<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-SETUJUI-CPO" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Tinjau limit kredit, jumlah, harga jual, pajak dan syarat pembayaran. Setujui pesanan. Stok fisik masih utuh.</p>
+<footer><label><input type="checkbox" data-number="48">Langkah selesai</label><span>Lanjut ke <b>Gudang</b> →</span></footer></article>
+<article id="l49"><div class="step"><strong>Langkah 49</strong><span>Masuk sebagai <b>Gudang</b> <code>gudang</code></span></div><h3>Pengiriman <span class="arrow">→</span> Cadangkan stok</h3><table><caption class="sr">Isian langkah 49</caption><tbody>
+<tr><th scope="row">Nomor referensi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-RES-CPO</span></td></tr>
+<tr><th scope="row">Tanggal transaksi</th><td>31/01/2027 · otomatis</td></tr>
+<tr><th scope="row">Baris pesanan</th><td><span class="ref" data-ref="J7-SO-CPO">J7-SO-CPO</span> · baris CPO</td></tr>
+<tr><th scope="row">Lot lulus uji mutu (QC)</th><td>Lot rilis <span class="ref" data-ref="J7-QC-CPO">J7-QC-CPO</span>, grade A · 63 kg</td></tr>
+<tr><th scope="row">Jumlah (kg)</th><td>63</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-RES-CPO<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-RES-CPO" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Pilih lot yang dirilis QC pada tahap 6. Cadangkan seluruh jumlah bebas lot ini. Sisa uang muka harus Rp347.760 sebelum Treasury masuk.</p>
+<footer><label><input type="checkbox" data-number="49">Langkah selesai</label><span>Lanjut ke <b>Treasury</b> →</span></footer></article>
+<article id="l50"><div class="step"><strong>Langkah 50</strong><span>Masuk sebagai <b>Treasury</b> <code>treasury</code></span></div><h3>Invoice dan kas <span class="arrow">→</span> Verifikasi penerimaan bank</h3><table><caption class="sr">Isian langkah 50</caption><tbody>
+<tr><th scope="row">Nomor referensi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-DP</span></td></tr>
+<tr><th scope="row">Tanggal transaksi</th><td>31/01/2027 · otomatis</td></tr>
+<tr><th scope="row">Rekening perusahaan</th><td>Bank Rimba J7</td></tr>
+<tr><th scope="row">Referensi mutasi bank</th><td>J7-MUTASI-DP</td></tr>
+<tr><th scope="row">Jumlah (Rp)</th><td>Rp347.760</td></tr>
+<tr><th scope="row">Referensi bukti</th><td>J7-BUKTI-DP</td></tr>
+<tr><th scope="row">Jenis dana</th><td>Uang muka pesanan</td></tr>
+<tr><th scope="row">Pelanggan</th><td>PT Rimba Latihan J7</td></tr>
+<tr><th scope="row">Pesanan penjualan</th><td><span class="ref" data-ref="J7-SO-CPO">J7-SO-CPO</span></td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-DP<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-DP" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Verifikasi Rp1.159.200 × 30% = Rp347.760. Pilih pesanan CPO yang disetujui. Gudang perlu memuat ulang Pengiriman. Jangan catat dana ini sebagai pendapatan kedua.</p>
+<footer><label><input type="checkbox" data-number="50">Langkah selesai</label><span>Lanjut ke <b>Gudang</b> →</span></footer></article>
+<article id="l51"><div class="step"><strong>Langkah 51</strong><span>Masuk sebagai <b>Gudang</b> <code>gudang</code></span></div><h3>Pengiriman <span class="arrow">→</span> Catat pengiriman</h3><table><caption class="sr">Isian langkah 51</caption><tbody>
+<tr><th scope="row">Nomor referensi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-SJ-CPO</span></td></tr>
+<tr><th scope="row">Tanggal transaksi</th><td>31/01/2027 · otomatis</td></tr>
+<tr><th scope="row">Reservasi</th><td><span class="ref" data-ref="J7-RES-CPO">J7-RES-CPO</span></td></tr>
+<tr><th scope="row">Jumlah (kg)</th><td>63</td></tr>
+<tr><th scope="row">Kendaraan</th><td>Truk demo 02</td></tr>
+<tr><th scope="row">Referensi bukti</th><td>J7-MUAT-CPO</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-SJ-CPO<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-SJ-CPO" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Cek sisa uang muka Rp0. Simpan surat jalan satu kali. Tunggu serah terima sebelum menagih.</p>
+<footer><label><input type="checkbox" data-number="51">Langkah selesai</label></footer></article>
+<article id="l52"><div class="step"><strong>Langkah 52</strong><span>Masuk sebagai <b>Gudang</b> <code>gudang</code></span></div><h3>Pengiriman <span class="arrow">→</span> Catat serah terima</h3><table><caption class="sr">Isian langkah 52</caption><tbody>
+<tr><th scope="row">Nomor referensi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-BAST-CPO</span></td></tr>
+<tr><th scope="row">Tanggal transaksi</th><td>31/01/2027 · otomatis</td></tr>
+<tr><th scope="row">Surat jalan</th><td><span class="ref" data-ref="J7-SJ-CPO">J7-SJ-CPO</span></td></tr>
+<tr><th scope="row">Diterima (kg)</th><td>63</td></tr>
+<tr><th scope="row">Disengketakan (kg)</th><td>0</td></tr>
+<tr><th scope="row">Penerima</th><td>Gudang pelanggan demo</td></tr>
+<tr><th scope="row">Kondisi mutu</th><td>Sesuai</td></tr>
+<tr><th scope="row">Referensi bukti</th><td>J7-TERIMA-CPO</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-BAST-CPO<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-BAST-CPO" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Simpan bukti serah terima. Jumlah yang disengketakan nol. Gunakan bukti ini sebagai dasar penagihan.</p>
+<footer><label><input type="checkbox" data-number="52">Langkah selesai</label><span>Lanjut ke <b>Finance</b> →</span></footer></article>
+<article id="l53"><div class="step"><strong>Langkah 53</strong><span>Masuk sebagai <b>Finance</b> <code>finance</code></span></div><h3>Invoice dan kas <span class="arrow">→</span> Terbitkan invoice</h3><table><caption class="sr">Isian langkah 53</caption><tbody>
+<tr><th scope="row">Nomor referensi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-FAKTUR-CPO</span></td></tr>
+<tr><th scope="row">Tanggal transaksi</th><td>31/01/2027 · otomatis</td></tr>
+<tr><th scope="row">Sumber tagihan 1</th><td>Penyerahan <span class="ref" data-ref="J7-BAST-CPO">J7-BAST-CPO</span></td></tr>
+<tr><th scope="row">Jumlah baris 1 (kg)</th><td>63</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-FAKTUR-CPO<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-FAKTUR-CPO" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Pilih <span class="ref" data-ref="J7-BAST-CPO">J7-BAST-CPO</span> sebagai dasar tagihan. Terbitkan invoice penuh Rp1.159.200 sebelum mengalokasikan uang muka.</p>
+<footer><label><input type="checkbox" data-number="53">Langkah selesai</label></footer></article>
+<article id="l54"><div class="step"><strong>Langkah 54</strong><span>Masuk sebagai <b>Finance</b> <code>finance</code></span></div><h3>Invoice dan kas <span class="arrow">→</span> Alokasikan pembayaran</h3><table><caption class="sr">Isian langkah 54</caption><tbody>
+<tr><th scope="row">Nomor referensi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-ALOKASI-DP</span></td></tr>
+<tr><th scope="row">Tanggal transaksi</th><td>31/01/2027 · otomatis</td></tr>
+<tr><th scope="row">Dana pelanggan</th><td><span class="ref" data-ref="J7-DP">J7-DP</span></td></tr>
+<tr><th scope="row">Invoice</th><td><span class="ref" data-ref="J7-FAKTUR-CPO">J7-FAKTUR-CPO</span></td></tr>
+<tr><th scope="row">Jumlah (Rp)</th><td>Rp347.760</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-ALOKASI-DP<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-ALOKASI-DP" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Gunakan uang muka yang sudah diverifikasi. Cek sisa invoice Rp811.440. Jangan mencatat penerimaan bank kedua untuk uang muka.</p>
+<footer><label><input type="checkbox" data-number="54">Langkah selesai</label><span>Lanjut ke <b>Treasury</b> →</span></footer></article>
+<article id="l55"><div class="step"><strong>Langkah 55</strong><span>Masuk sebagai <b>Treasury</b> <code>treasury</code></span></div><h3>Invoice dan kas <span class="arrow">→</span> Verifikasi penerimaan bank</h3><table><caption class="sr">Isian langkah 55</caption><tbody>
+<tr><th scope="row">Nomor referensi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-KAS-CPO</span></td></tr>
+<tr><th scope="row">Tanggal transaksi</th><td>31/01/2027 · otomatis</td></tr>
+<tr><th scope="row">Rekening perusahaan</th><td>J7-BANK</td></tr>
+<tr><th scope="row">Referensi mutasi bank</th><td>J7-MUTASI-CPO</td></tr>
+<tr><th scope="row">Jumlah (Rp)</th><td>Rp811.440</td></tr>
+<tr><th scope="row">Referensi bukti</th><td>J7-BUKTI-CPO</td></tr>
+<tr><th scope="row">Jenis dana</th><td>Pembayaran pelanggan</td></tr>
+<tr><th scope="row">Pelanggan</th><td>PT Rimba Latihan J7</td></tr>
+<tr><th scope="row">Pesanan penjualan</th><td>Biarkan kosong</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-KAS-CPO<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-KAS-CPO" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Pilih Pembayaran pelanggan. Gunakan mutasi pelunasan Rp811.440 yang berbeda dari uang muka.</p>
+<footer><label><input type="checkbox" data-number="55">Langkah selesai</label><span>Lanjut ke <b>Finance</b> →</span></footer></article>
+<article id="l56"><div class="step"><strong>Langkah 56</strong><span>Masuk sebagai <b>Finance</b> <code>finance</code></span></div><h3>Invoice dan kas <span class="arrow">→</span> Alokasikan pembayaran</h3><table><caption class="sr">Isian langkah 56</caption><tbody>
+<tr><th scope="row">Nomor referensi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-PELUNASAN-CPO</span></td></tr>
+<tr><th scope="row">Tanggal transaksi</th><td>31/01/2027 · otomatis</td></tr>
+<tr><th scope="row">Dana pelanggan</th><td><span class="ref" data-ref="J7-KAS-CPO">J7-KAS-CPO</span></td></tr>
+<tr><th scope="row">Invoice</th><td><span class="ref" data-ref="J7-FAKTUR-CPO">J7-FAKTUR-CPO</span></td></tr>
+<tr><th scope="row">Jumlah (Rp)</th><td>Rp811.440</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-PELUNASAN-CPO<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-PELUNASAN-CPO" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Pilih dana yang baru diverifikasi untuk invoice CPO. Simpan satu kali. Sisa piutang dan dana harus Rp0.</p>
+<footer><label><input type="checkbox" data-number="56">Langkah selesai</label><span>Lanjut ke <b>Sales</b> →</span></footer></article>
+<div class="paging"><a href="#g6">← Sebelumnya</a><a href="#g8">Penjualan PK →</a></div></section>
+<section id="g8" tabindex="-1"><p class="eyebrow">Tahap 08 / 10 · Langkah 57–65</p><h2>Jual PK dengan pembayaran tempo</h2><p class="desc">Pakai pelanggan yang sama. Kendali PK berpindah saat pengiriman. Manajemen menyetujui pesanan tempo. Nilai barang Rp112.500, pajak Rp16.875 dan total Rp129.375.</p>
+<article id="l57"><div class="step"><strong>Langkah 57</strong><span>Masuk sebagai <b>Sales</b> <code>sales</code></span></div><h3>Pesanan pelanggan <span class="arrow">→</span> Catat versi kontrak</h3><table><caption class="sr">Isian langkah 57</caption><tbody>
+<tr><th scope="row">Nomor referensi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-KONTRAK-PK</span></td></tr>
+<tr><th scope="row">Tanggal transaksi</th><td>31/01/2027 · otomatis</td></tr>
+<tr><th scope="row">Pelanggan</th><td>PT Rimba Latihan J7</td></tr>
+<tr><th scope="row">Versi kontrak</th><td>Versi 1 · Kontrak baru</td></tr>
+<tr><th scope="row">Produk</th><td>PK</td></tr>
+<tr><th scope="row">Harga per kg (Rp)</th><td>Otomatis · Rp7.500</td></tr>
+<tr><th scope="row">Pajak kontrak (%)</th><td>Otomatis · 15%</td></tr>
+<tr><th scope="row">Grade mutu</th><td>A</td></tr>
+<tr><th scope="row">Kendali berpindah saat</th><td>Barang keluar dari gudang</td></tr>
+<tr><th scope="row">Hak tagih</th><td>Tanpa syarat</td></tr>
+<tr><th scope="row">Kota penyerahan</th><td>Palembang (opsional)</td></tr>
+<tr><th scope="row">Termin (hari)</th><td>10</td></tr>
+<tr><th scope="row">Ketentuan uang muka</th><td>Tanpa uang muka · pembayaran tempo</td></tr>
+<tr><th scope="row">Simulasi jumlah (kg)</th><td>15</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-KONTRAK-PK<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-KONTRAK-PK" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Buat kontrak baru versi 1 untuk PK. Pilih Tanpa uang muka · pembayaran tempo. Simulasi 15 kg menghasilkan tagihan Rp129.375.</p>
+<footer><label><input type="checkbox" data-number="57">Langkah selesai</label></footer></article>
+<article id="l58"><div class="step"><strong>Langkah 58</strong><span>Masuk sebagai <b>Sales</b> <code>sales</code></span></div><h3>Pesanan pelanggan <span class="arrow">→</span> Buat pesanan penjualan</h3><table><caption class="sr">Isian langkah 58</caption><tbody>
+<tr><th scope="row">Nomor referensi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-SO-PK</span></td></tr>
+<tr><th scope="row">Tanggal transaksi</th><td>31/01/2027 · otomatis</td></tr>
+<tr><th scope="row">Kontrak 1</th><td><span class="ref" data-ref="J7-KONTRAK-PK">J7-KONTRAK-PK</span> versi 1</td></tr>
+<tr><th scope="row">Jumlah baris 1 (kg)</th><td>15</td></tr>
+<tr><th scope="row">Penawaran baris 1</th><td>Biarkan kosong</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-SO-PK<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-SO-PK" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Pilih kontrak versi 1 untuk produk ini. Isi satu baris pesanan. Cek total lalu simpan dan lanjutkan ke Manajemen.</p>
+<footer><label><input type="checkbox" data-number="58">Langkah selesai</label><span>Lanjut ke <b>Manajemen</b> →</span></footer></article>
+<article id="l59"><div class="step"><strong>Langkah 59</strong><span>Masuk sebagai <b>Manajemen</b> <code>manajer</code></span></div><h3>Pesanan pelanggan <span class="arrow">→</span> Setujui pesanan</h3><table><caption class="sr">Isian langkah 59</caption><tbody>
+<tr><th scope="row">Nomor referensi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-SETUJUI-PK</span></td></tr>
+<tr><th scope="row">Tanggal transaksi</th><td>31/01/2027 · otomatis</td></tr>
+<tr><th scope="row">Pesanan penjualan</th><td><span class="ref" data-ref="J7-SO-PK">J7-SO-PK</span></td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-SETUJUI-PK<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-SETUJUI-PK" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Tinjau limit kredit, jumlah, harga jual, pajak dan syarat pembayaran. Setujui pesanan. Stok fisik masih utuh.</p>
+<footer><label><input type="checkbox" data-number="59">Langkah selesai</label><span>Lanjut ke <b>Gudang</b> →</span></footer></article>
+<article id="l60"><div class="step"><strong>Langkah 60</strong><span>Masuk sebagai <b>Gudang</b> <code>gudang</code></span></div><h3>Pengiriman <span class="arrow">→</span> Cadangkan stok</h3><table><caption class="sr">Isian langkah 60</caption><tbody>
+<tr><th scope="row">Nomor referensi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-RES-PK</span></td></tr>
+<tr><th scope="row">Tanggal transaksi</th><td>31/01/2027 · otomatis</td></tr>
+<tr><th scope="row">Baris pesanan</th><td><span class="ref" data-ref="J7-SO-PK">J7-SO-PK</span> · baris PK</td></tr>
+<tr><th scope="row">Lot lulus uji mutu (QC)</th><td>Lot rilis <span class="ref" data-ref="J7-QC-PK">J7-QC-PK</span>, grade A · 15 kg</td></tr>
+<tr><th scope="row">Jumlah (kg)</th><td>15</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-RES-PK<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-RES-PK" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Pilih lot yang dirilis QC pada tahap 6. Cadangkan seluruh jumlah bebas lot ini. Pesanan tempo ini tidak memerlukan uang muka.</p>
+<footer><label><input type="checkbox" data-number="60">Langkah selesai</label></footer></article>
+<article id="l61"><div class="step"><strong>Langkah 61</strong><span>Masuk sebagai <b>Gudang</b> <code>gudang</code></span></div><h3>Pengiriman <span class="arrow">→</span> Catat pengiriman</h3><table><caption class="sr">Isian langkah 61</caption><tbody>
+<tr><th scope="row">Nomor referensi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-SJ-PK</span></td></tr>
+<tr><th scope="row">Tanggal transaksi</th><td>31/01/2027 · otomatis</td></tr>
+<tr><th scope="row">Reservasi</th><td><span class="ref" data-ref="J7-RES-PK">J7-RES-PK</span></td></tr>
+<tr><th scope="row">Jumlah (kg)</th><td>15</td></tr>
+<tr><th scope="row">Kendaraan</th><td>Truk demo 02</td></tr>
+<tr><th scope="row">Referensi bukti</th><td>J7-MUAT-PK</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-SJ-PK<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-SJ-PK" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Simpan surat jalan dan catat nomornya. Pendapatan PK diakui saat pengiriman.</p>
+<footer><label><input type="checkbox" data-number="61">Langkah selesai</label></footer></article>
+<article id="l62"><div class="step"><strong>Langkah 62</strong><span>Masuk sebagai <b>Gudang</b> <code>gudang</code></span></div><h3>Pengiriman <span class="arrow">→</span> Catat serah terima</h3><table><caption class="sr">Isian langkah 62</caption><tbody>
+<tr><th scope="row">Nomor referensi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-BAST-PK</span></td></tr>
+<tr><th scope="row">Tanggal transaksi</th><td>31/01/2027 · otomatis</td></tr>
+<tr><th scope="row">Surat jalan</th><td><span class="ref" data-ref="J7-SJ-PK">J7-SJ-PK</span></td></tr>
+<tr><th scope="row">Diterima (kg)</th><td>15</td></tr>
+<tr><th scope="row">Disengketakan (kg)</th><td>0</td></tr>
+<tr><th scope="row">Penerima</th><td>Gudang pelanggan demo</td></tr>
+<tr><th scope="row">Kondisi mutu</th><td>Sesuai</td></tr>
+<tr><th scope="row">Referensi bukti</th><td>J7-TERIMA-PK</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-BAST-PK<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-BAST-PK" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Simpan bukti serah terima. Jumlah yang disengketakan nol. Bukti ini melengkapi pengiriman tanpa mencatat pendapatan lagi.</p>
+<footer><label><input type="checkbox" data-number="62">Langkah selesai</label><span>Lanjut ke <b>Finance</b> →</span></footer></article>
+<article id="l63"><div class="step"><strong>Langkah 63</strong><span>Masuk sebagai <b>Finance</b> <code>finance</code></span></div><h3>Invoice dan kas <span class="arrow">→</span> Terbitkan invoice</h3><table><caption class="sr">Isian langkah 63</caption><tbody>
+<tr><th scope="row">Nomor referensi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-FAKTUR-PK</span></td></tr>
+<tr><th scope="row">Tanggal transaksi</th><td>31/01/2027 · otomatis</td></tr>
+<tr><th scope="row">Sumber tagihan 1</th><td>Penyerahan <span class="ref" data-ref="J7-SJ-PK">J7-SJ-PK</span></td></tr>
+<tr><th scope="row">Jumlah baris 1 (kg)</th><td>15</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-FAKTUR-PK<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-FAKTUR-PK" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Pilih <span class="ref" data-ref="J7-SJ-PK">J7-SJ-PK</span> sebagai dasar tagihan. Periksa 15 kg × Rp7.500 = Rp112.500 ditambah pajak Rp16.875. Terbitkan invoice Rp129.375.</p>
+<footer><label><input type="checkbox" data-number="63">Langkah selesai</label><span>Lanjut ke <b>Treasury</b> →</span></footer></article>
+<article id="l64"><div class="step"><strong>Langkah 64</strong><span>Masuk sebagai <b>Treasury</b> <code>treasury</code></span></div><h3>Invoice dan kas <span class="arrow">→</span> Verifikasi penerimaan bank</h3><table><caption class="sr">Isian langkah 64</caption><tbody>
+<tr><th scope="row">Nomor referensi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-KAS-PK</span></td></tr>
+<tr><th scope="row">Tanggal transaksi</th><td>31/01/2027 · otomatis</td></tr>
+<tr><th scope="row">Rekening perusahaan</th><td>J7-BANK</td></tr>
+<tr><th scope="row">Referensi mutasi bank</th><td>J7-MUTASI-PK</td></tr>
+<tr><th scope="row">Jumlah (Rp)</th><td>Rp129.375</td></tr>
+<tr><th scope="row">Referensi bukti</th><td>J7-BUKTI-PK</td></tr>
+<tr><th scope="row">Jenis dana</th><td>Pembayaran pelanggan</td></tr>
+<tr><th scope="row">Pelanggan</th><td>PT Rimba Latihan J7</td></tr>
+<tr><th scope="row">Pesanan penjualan</th><td>Biarkan kosong</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-KAS-PK<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-KAS-PK" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Pilih Pembayaran pelanggan. Gunakan mutasi PK Rp129.375. Saldo Bank Rimba J7 menjadi Rp1.288.575.</p>
+<footer><label><input type="checkbox" data-number="64">Langkah selesai</label><span>Lanjut ke <b>Finance</b> →</span></footer></article>
+<article id="l65"><div class="step"><strong>Langkah 65</strong><span>Masuk sebagai <b>Finance</b> <code>finance</code></span></div><h3>Invoice dan kas <span class="arrow">→</span> Alokasikan pembayaran</h3><table><caption class="sr">Isian langkah 65</caption><tbody>
+<tr><th scope="row">Nomor referensi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-PELUNASAN-PK</span></td></tr>
+<tr><th scope="row">Tanggal transaksi</th><td>31/01/2027 · otomatis</td></tr>
+<tr><th scope="row">Dana pelanggan</th><td><span class="ref" data-ref="J7-KAS-PK">J7-KAS-PK</span></td></tr>
+<tr><th scope="row">Invoice</th><td><span class="ref" data-ref="J7-FAKTUR-PK">J7-FAKTUR-PK</span></td></tr>
+<tr><th scope="row">Jumlah (Rp)</th><td>Rp129.375</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-PELUNASAN-PK<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-PELUNASAN-PK" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Pilih dana yang baru diverifikasi untuk invoice PK. Simpan satu kali. Sisa piutang dan dana harus Rp0.</p>
+<footer><label><input type="checkbox" data-number="65">Langkah selesai</label></footer></article>
+<div class="paging"><a href="#g7">← Sebelumnya</a><a href="#g9">Pembayaran pemasok →</a></div></section>
+<section id="g9" tabindex="-1"><p class="eyebrow">Tahap 09 / 10 · Langkah 66–70</p><h2>Bayar pemasok dari hasil penjualan</h2><p class="desc">Pastikan Bank Rimba J7 berisi Rp1.288.575 dari tiga mutasi masuk. Bayar utang pemasok Rp900.000 dengan rekening ini.</p>
+<article id="l66"><div class="step"><strong>Langkah 66</strong><span>Masuk sebagai <b>Finance</b> <code>finance</code></span></div><h3>Voucher dan rekonsiliasi <span class="arrow">→</span> Ajukan voucher pembayaran</h3><table><caption class="sr">Isian langkah 66</caption><tbody>
+<tr><th scope="row">Rekening perusahaan</th><td>Bank Rimba J7 (J7-BANK)</td></tr>
+<tr><th scope="row">Nomor voucher</th><td><em>Otomatis</em> <span class="muted">Contoh J7-BAYAR</span></td></tr>
+<tr><th scope="row">Kewajiban · baris 1</th><td>Utang J7-INV Rp900.000</td></tr>
+<tr><th scope="row">Rekening tujuan terverifikasi · baris 1</th><td>Pemasok Demo A · DEMO-2612-REK-VENDOR</td></tr>
+<tr><th scope="row">Nominal (Rp) · baris 1</th><td>Rp900.000</td></tr>
+</tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor voucher · J7-BAYAR<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-BAYAR" placeholder="Tempel nomor dari aplikasi"></label></details>
+<p class="result">Klik Simpan. Cek tujuan dan sisa. Simpan satu voucher. Jika target kosong, Treasury harus memeriksa rekening pemasok yang sama. Jangan pilih rekening karyawan.</p>
+<footer><label><input type="checkbox" data-number="66">Langkah selesai</label><span>Lanjut ke <b>Manajemen</b> →</span></footer></article>
+<article id="l67"><div class="step"><strong>Langkah 67</strong><span>Masuk sebagai <b>Manajemen</b> <code>manajer</code></span></div><h3>Voucher pembayaran <span class="arrow">→</span> Setujui voucher</h3><table><caption class="sr">Isian langkah 67</caption><tbody>
+<tr><th scope="row">Voucher diajukan</th><td><span class="ref" data-ref="J7-BAYAR">J7-BAYAR</span></td></tr>
+<tr><th scope="row">Catatan persetujuan</th><td>Cocok dengan J7-INV dan rekening pemasok</td></tr>
+</tbody></table>
+<p class="result">Klik Simpan. Status harus Disetujui. Ini izin membayar, belum bukti keluar bank.</p>
+<footer><label><input type="checkbox" data-number="67">Langkah selesai</label><span>Lanjut ke <b>Finance</b> →</span></footer></article>
+<article id="l68"><div class="step"><strong>Langkah 68</strong><span>Masuk sebagai <b>Finance</b> <code>finance</code></span></div><h3>Voucher dan rekonsiliasi <span class="arrow">→</span> Reservasi dana dan mulai percobaan</h3><table><caption class="sr">Isian langkah 68</caption><tbody>
+<tr><th scope="row">Baris voucher</th><td><span class="ref" data-ref="J7-BAYAR">J7-BAYAR</span> baris Pemasok Demo A Rp900.000</td></tr>
+</tbody></table>
+<p class="result">Reservasi dan mulai pembayaran satu kali. Jika belum ada hasil bank, cek percobaan ini sebelum mencoba lagi.</p>
+<footer><label><input type="checkbox" data-number="68">Langkah selesai</label><span>Lanjut ke <b>Treasury</b> →</span></footer></article>
+<article id="l69"><div class="step"><strong>Langkah 69</strong><span>Masuk sebagai <b>Treasury</b> <code>treasury</code></span></div><h3>Rekonsiliasi bank <span class="arrow">→</span> Rekonsiliasi hasil transfer</h3><table><caption class="sr">Isian langkah 69</caption><tbody>
+<tr><th scope="row">Percobaan aktif</th><td>Percobaan <span class="ref" data-ref="J7-BAYAR">J7-BAYAR</span></td></tr>
+<tr><th scope="row">Hasil</th><td>Bank mengonfirmasi dana keluar</td></tr>
+<tr><th scope="row">Referensi bukti</th><td>J7-SLIP</td></tr>
+<tr><th scope="row">Tanggal penyelesaian jika berbeda</th><td>Biarkan kosong</td></tr>
+<tr><th scope="row">Referensi bank</th><td>J7-OUT</td></tr>
+<tr><th scope="row">Tanggal mutasi</th><td>31/01/2027</td></tr>
+<tr><th scope="row">Nominal terkonfirmasi (Rp)</th><td>Rp900.000</td></tr>
+<tr><th scope="row">Nama penerima pada bukti</th><td>Pemasok Demo A</td></tr>
+<tr><th scope="row">Rekening tujuan pada bukti</th><td>DEMO-2612-REK-VENDOR</td></tr>
+</tbody></table>
+<p class="result">Pastikan penerima dan rekening sesuai. Rekonsiliasi satu kali. Saldo akhir Bank Rimba J7 Rp388.575. Jangan membuat mutasi manual tambahan.</p>
+<footer><label><input type="checkbox" data-number="69">Langkah selesai</label><span>Lanjut ke <b>Akuntansi</b> →</span></footer></article>
+<article id="l70"><div class="step"><strong>Langkah 70</strong><span>Masuk sebagai <b>Akuntansi</b> <code>akuntansi</code></span></div><h3>Utang pemasok <span class="arrow">→</span> Buku besar</h3><table><caption class="sr">Isian langkah 70</caption><tbody>
+<tr><th scope="row">Cari</th><td>J7-INV lalu J7-OUT</td></tr>
+</tbody></table>
+<p class="result">Periksa sisa utang nol atau tidak muncul lagi di daftar terbuka. Telusuri jurnal penyelesaian. Treasury memeriksa perubahan saldo bank.</p>
+<footer><label><input type="checkbox" data-number="70">Langkah selesai</label><span>Lanjut ke <b>Auditor</b> →</span></footer></article>
+<div class="paging"><a href="#g8">← Sebelumnya</a><a href="#g10">Pemeriksaan akhir →</a></div></section>
+<section id="g10" tabindex="-1"><p class="eyebrow">Tahap 10 / 10 · Langkah 71–73</p><h2>Cocokkan hasil empat siklus</h2><p class="desc">Gunakan nomor asli yang Anda catat. Bandingkan mutasi latihan ini saja. Saldo perusahaan juga memuat transaksi demo bulan lain.</p>
+<article id="l71"><div class="step"><strong>Langkah 71</strong><span>Masuk sebagai <b>Auditor</b> <code>auditor</code></span></div><h3>Buku besar <span class="arrow">→</span> jurnal dan referensi</h3><table><caption class="sr">Isian langkah 71</caption><tbody>
+<tr><th scope="row">Pengadaan</th><td><span class="ref" data-ref="J7-BPB">J7-BPB</span> dan J7-INV · satu penerimaan Rp900.000</td></tr>
+<tr><th scope="row">Biaya batch</th><td>Rp900.000 + Rp30.000 = Rp930.000</td></tr>
+<tr><th scope="row">Penjualan sebelum pajak</th><td>Rp1.008.000 + Rp112.500 = Rp1.120.500</td></tr>
+<tr><th scope="row">Pajak penjualan</th><td>Rp151.200 + Rp16.875 = Rp168.075</td></tr>
+<tr><th scope="row">Bank Rimba J7</th><td>Rp1.288.575 − Rp900.000 = Rp388.575</td></tr>
+<tr><th scope="row">Piutang dan utang pemasok J7</th><td>Rp0</td></tr>
+<tr><th scope="row">Utang gaji Wulan J7</th><td>Rp4.900.000 belum dibayar</td></tr>
+<tr><th scope="row">Jurnal</th><td>Total debit sama dengan kredit</td></tr>
+</tbody></table>
+<p class="result">Selisih penjualan dan biaya batch Rp190.500 belum memperhitungkan overhead Rp4.970.000. Cocokkan sumber setiap mutasi. Jangan menambah jurnal manual untuk mengulangi pencatatan otomatis.</p>
+<footer><label><input type="checkbox" data-number="71">Langkah selesai</label><span>Lanjut ke <b>Gudang</b> →</span></footer></article>
+<article id="l72"><div class="step"><strong>Langkah 72</strong><span>Masuk sebagai <b>Gudang</b> <code>gudang</code></span></div><h3>Stok <span class="arrow">→</span> Saldo per lot</h3><table><caption class="sr">Isian langkah 72</caption><tbody>
+<tr><th scope="row">Lot TBS J7</th><td>300 diterima − 300 diolah = 0 kg</td></tr>
+<tr><th scope="row">Lot CPO J7</th><td>63 dirilis − 63 dikirim = 0 kg</td></tr>
+<tr><th scope="row">Lot PK J7</th><td>15 dirilis − 15 dikirim = 0 kg</td></tr>
+</tbody></table>
+<p class="result">Jika saldo nol tidak ditampilkan, periksa mutasi pada nomor lot. Simulasi hanya merinci dua produk. Selisih massa 222 kg perlu ditelusuri sebelum menyimpulkan kehilangan.</p>
+<footer><label><input type="checkbox" data-number="72">Langkah selesai</label><span>Lanjut ke <b>Manajemen</b> →</span></footer></article>
+<article id="l73"><div class="step"><strong>Langkah 73</strong><span>Masuk sebagai <b>Manajemen</b> <code>manajer</code></span></div><h3>Laporan dan tinjauan akhir</h3><table><caption class="sr">Isian langkah 73</caption><tbody>
+<tr><th scope="row">Rendemen CPO</th><td>63 ÷ 300 = 21%</td></tr>
+<tr><th scope="row">Rendemen PK</th><td>15 ÷ 300 = 5%</td></tr>
+<tr><th scope="row">Kekurangan kas untuk gaji</th><td>Rp4.900.000 − Rp388.575 = Rp4.511.425</td></tr>
+</tbody></table>
+<p class="result">Cocokkan slip, bukti serah terima, mutasi dan voucher. Skenario berakhir dengan utang gaji terbuka. Jangan membuat penerimaan fiktif atau menandai gaji lunas.</p>
+<footer><label><input type="checkbox" data-number="73">Langkah selesai</label></footer></article>
+<div class="paging"><a href="#g9">← Sebelumnya</a><a href="#g1">Kembali ke awal ↑</a></div></section>
+</main></div>
+<script>
+const one=(s,p=document)=>p.querySelector(s),all=(s,p=document)=>[...p.querySelectorAll(s)];
+const groups=all("section"),boxes=all("[data-number]"),notes=all("[data-no]"),links=all("nav a");
+const key="andira.guide.j7.v1";
+let data={};
+try{data=JSON.parse(localStorage.getItem(key)||"{}");if(!data||typeof data!=="object")data={}}catch{}
+const number=box=>Number(box.dataset.number);
+function progress(){
+ const total=boxes.filter(b=>b.checked).length;
+ one("progress").value=total;
+ one("#count").textContent=total+" / "+boxes.length;
+ const next=boxes.find(b=>!b.checked);
+ one("#resume").textContent=!next?"Cek hasil akhir →":(total?"Lanjut langkah ":"Mulai langkah ")+number(next)+" →";
+ links.forEach((a,i)=>{
+  const local=all("[data-number]",groups[i]);
+  const done=local.filter(b=>b.checked).length;
+  one("small",a).textContent=done+"/"+local.length;
+  a.classList.toggle("done",done===local.length);
+ });
+}
+function save(){
+ data={checks:boxes.filter(b=>b.checked).map(number),memo:Object.fromEntries(notes.map(n=>[n.dataset.no,n.value.trim()]))};
+ try{localStorage.setItem(key,JSON.stringify(data))}catch{one("#notice").textContent="Browser tidak bisa menyimpan progres. Catat nomor di tempat lain sebelum keluar."}
+ progress()
+}
+function updateRef(n){
+ const id=n.dataset.no;
+ all('[data-ref="'+id+'"]').forEach(el=>{
+  el.textContent=n.value.trim()||id;
+  el.classList.toggle("filled",!!n.value.trim());
+  el.title=n.value.trim()?"Contoh "+id:"";
+ });
+}
+for(const b of boxes){b.checked=Array.isArray(data.checks)&&data.checks.includes(number(b));b.onchange=save}
+for(const n of notes){
+ const v=data.memo?.[n.dataset.no];
+ n.value=typeof v==="string"?v.slice(0,60):"";
+ if(n.value)updateRef(n);
+ n.oninput=()=>{updateRef(n);save()};
+}
+function go(){
+ const slug=location.hash.slice(1);
+ const target=/^(g|l)[0-9]{1,2}$/.test(slug)?document.getElementById(slug):null;
+ const group=target?.closest("section")||groups[0];
+ groups.forEach(g=>g.hidden=g!==group);
+ links.forEach(a=>{if(a.hash==="#"+group.id)a.setAttribute("aria-current","step");else a.removeAttribute("aria-current")});
+ one("#chapter").value=group.id;
+ one("#skip").href="#"+group.id;
+ if(!target)return;
+ const scrollTarget=target.tagName==="ARTICLE"?target:group;
+ scrollTarget.tabIndex=-1;
+ scrollTarget.focus({preventScroll:true});
+ scrollTarget.scrollIntoView({block:"start"})
+}
+function jump(id){if(location.hash==="#"+id)go();else location.hash=id}
+one("#resume").onclick=()=>{const next=boxes.find(b=>!b.checked);jump(next?"l"+number(next):"g10")};
+one("#clear").onclick=()=>{
+ if(!confirm("Hapus seluruh centang dan catatan nomor di panduan ini? Transaksi di simulasi tetap tersimpan."))return;
+ for(const b of boxes)b.checked=false;
+ for(const n of notes){n.value="";updateRef(n)}
+ save();jump("g1")
+};
+one("#chapter").onchange=e=>jump(e.target.value);
+one("#print").onclick=()=>window.print();
+window.addEventListener("hashchange",go);
+progress();go()
+</script></body></html>
