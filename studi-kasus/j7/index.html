@@ -219,13 +219,13 @@ input[type=checkbox]{width:20px;height:20px;margin:0;accent-color:var(--blue)}
 <tr><th scope="row">Tanggal tindakan</th><td>01/01/2027</td></tr>
 <tr><th scope="row">Catatan tindakan</th><td>Pilih sesuai tindakan · Setuju</td></tr>
 </tbody></table>
-<p class="result">Gunakan 1 Januari 2027 untuk tindakan awal. Periksa status Disetujui dan penempatan Wulan J7. Hindari membuat penempatan kedua.</p>
+<p class="result">Di Tinjau pengajuan, pilih Setujui lalu Simpan keputusan. Jika ada kesalahan, pilih Kembalikan untuk revisi. Tolak final menghentikan pengajuan dan memerlukan alasan. Gunakan 1 Januari 2027 untuk tindakan awal. Periksa status Disetujui dan penempatan Wulan J7. Hindari membuat penempatan kedua.</p>
 <footer><label><input type="checkbox" data-number="11">Langkah selesai</label><span>Lanjut ke <b>HRGA</b> →</span></footer></article>
 <article id="l12"><div class="step"><strong>Langkah 12</strong><span>Masuk sebagai <b>HRGA</b> <code>hrga</code></span></div><h3>Kepesertaan BPJS <span class="arrow">→</span> Tambah kepesertaan BPJS</h3><table><caption class="sr">Isian langkah 12</caption><tbody>
 <tr><th scope="row">Nomor referensi</th><td><em>Otomatis</em> <span class="muted">Contoh J7-BPJS</span></td></tr>
 <tr><th scope="row">Tanggal efektif</th><td>01/01/2027</td></tr>
 <tr><th scope="row">Karyawan</th><td>Wulan J7 · <span class="ref" data-ref="PEG-J7">PEG-J7</span></td></tr>
-<tr><th scope="row">Nomor kepesertaan</th><td>SIM-J7-KES</td></tr>
+<tr><th scope="row">Nomor kepesertaan</th><td>Otomatis. Pertahankan nomor simulasi yang muncul.</td></tr>
 <tr><th scope="row">Program</th><td>Kesehatan</td></tr>
 </tbody></table>
 <details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-BPJS<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-BPJS" placeholder="Tempel nomor dari aplikasi"></label></details>
@@ -252,7 +252,7 @@ input[type=checkbox]{width:20px;height:20px;margin:0;accent-color:var(--blue)}
 <article id="l15"><div class="step"><strong>Langkah 15</strong><span>Masuk sebagai <b>HSE</b> <code>hse</code></span></div><h3>Peserta dan sertifikasi <span class="arrow">→</span> <span class="ref" data-ref="J7-PESERTA">J7-PESERTA</span> <span class="arrow">→</span> Catat kelulusan</h3><table><caption class="sr">Isian langkah 15</caption><tbody>
 <tr><th scope="row">Tanggal tindakan</th><td>02/01/2027</td></tr>
 <tr><th scope="row">Catatan tindakan</th><td>Lulus orientasi K3</td></tr>
-<tr><th scope="row">Nomor sertifikat</th><td>SIM-K3-J7</td></tr>
+<tr><th scope="row">Nomor sertifikat</th><td>Otomatis. Pertahankan nomor simulasi yang muncul.</td></tr>
 <tr><th scope="row">Berlaku sampai</th><td>02/01/2028</td></tr>
 </tbody></table>
 <p class="result">Simpan dan cek status Lulus. Sertifikat tidak otomatis membuat presensi.</p>
@@ -347,7 +347,7 @@ input[type=checkbox]{width:20px;height:20px;margin:0;accent-color:var(--blue)}
 <p class="result">Simpan penerimaan. Buka detail bukti terima, pilih Konfirmasi posting. Cek Stok → Saldo per lot, 300 kg senilai Rp900.000. Catat lot baru untuk Produksi.</p>
 <footer><label><input type="checkbox" data-number="24">Langkah selesai</label><span>Lanjut ke <b>Akuntansi</b> →</span></footer></article>
 <article id="l25"><div class="step"><strong>Langkah 25</strong><span>Masuk sebagai <b>Akuntansi</b> <code>akuntansi</code></span></div><h3>Invoice pemasok</h3><table><caption class="sr">Isian langkah 25</caption><tbody>
-<tr><th scope="row">Nomor referensi dokumen</th><td>J7-INV</td></tr>
+<tr><th scope="row">Nomor invoice dari pemasok</th><td>Otomatis. Catat nomor yang muncul untuk langkah berikutnya (contoh J7-INV).</td></tr>
 <tr><th scope="row">Tanggal dokumen</th><td>31/01/2027</td></tr>
 <tr><th scope="row">Pemasok</th><td>Pemasok Demo A</td></tr>
 <tr><th scope="row">Jatuh tempo</th><td>10/02/2027</td></tr>
@@ -357,16 +357,17 @@ input[type=checkbox]{width:20px;height:20px;margin:0;accent-color:var(--blue)}
 <tr><th scope="row">Harga satuan (Rp)</th><td>Otomatis · Rp3.000</td></tr>
 <tr><th scope="row">Pajak masukan baris (Rp)</th><td>0</td></tr>
 </tbody></table>
+<details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor invoice · J7-INV<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-INV" placeholder="Tempel nomor dari aplikasi"></label></details>
 <p class="result">Pilih bukti 300 kg. Pajak pembelian Rp0 untuk skenario ini. Pajak penjualan nanti dihitung sendiri oleh aplikasi.</p>
 <footer><label><input type="checkbox" data-number="25">Langkah selesai</label><span>Lanjut ke <b>Manajemen</b> →</span></footer></article>
-<article id="l26"><div class="step"><strong>Langkah 26</strong><span>Masuk sebagai <b>Manajemen</b> <code>manajer</code></span></div><h3>Dokumen pengadaan <span class="arrow">→</span> J7-INV</h3><table><caption class="sr">Isian langkah 26</caption><tbody>
+<article id="l26"><div class="step"><strong>Langkah 26</strong><span>Masuk sebagai <b>Manajemen</b> <code>manajer</code></span></div><h3>Dokumen pengadaan <span class="arrow">→</span> <span class="ref" data-ref="J7-INV">J7-INV</span></h3><table><caption class="sr">Isian langkah 26</caption><tbody>
 <tr><th scope="row">Keputusan</th><td>Setujui</td></tr>
 <tr><th scope="row">Alasan keputusan atau persetujuan selisih</th><td>Harga, pajak simulasi dan jumlah sesuai BPB</td></tr>
 <tr><th scope="row">Persetujuan selisih harga atau pajak</th><td>Tidak ada selisih atau pajak</td></tr>
 </tbody></table>
 <p class="result">Klik Simpan keputusan. Cek Disetujui. Jika data salah, pilih Kembalikan untuk revisi, tulis alasan, lalu minta pembuat memperbaiki nomor yang sama.</p>
 <footer><label><input type="checkbox" data-number="26">Langkah selesai</label><span>Lanjut ke <b>Akuntansi</b> →</span></footer></article>
-<article id="l27"><div class="step"><strong>Langkah 27</strong><span>Masuk sebagai <b>Akuntansi</b> <code>akuntansi</code></span></div><h3>Invoice pemasok → Dokumen unit PKS → J7-INV</h3><p>Gunakan browser latihan yang sama. Klik Invoice pemasok, gulir ke Dokumen unit PKS dan buka nomor invoice dari langkah 25. Jangan membuat invoice lagi. Jika statusnya Disetujui, klik Konfirmasi posting sekali. Jika sudah dibukukan, langsung cek Utang pemasok.</p><table><caption class="sr">Isian langkah 27</caption><tbody>
+<article id="l27"><div class="step"><strong>Langkah 27</strong><span>Masuk sebagai <b>Akuntansi</b> <code>akuntansi</code></span></div><h3>Invoice pemasok → Dokumen unit PKS → <span class="ref" data-ref="J7-INV">J7-INV</span></h3><p>Gunakan browser latihan yang sama. Klik Invoice pemasok, gulir ke Dokumen unit PKS dan buka nomor invoice dari langkah 25. Jangan membuat invoice lagi. Jika statusnya Disetujui, klik Konfirmasi posting sekali. Jika sudah dibukukan, langsung cek Utang pemasok.</p><table><caption class="sr">Isian langkah 27</caption><tbody>
 <tr><th scope="row">Tindakan</th><td>Konfirmasi posting</td></tr>
 </tbody></table>
 <p class="result">Cek Utang pemasok Rp900.000. Invoice tidak menambah stok lagi. Tunda pembayaran sampai hasil penjualan diterima di tahap 9.</p>
@@ -610,7 +611,7 @@ input[type=checkbox]{width:20px;height:20px;margin:0;accent-color:var(--blue)}
 <tr><th scope="row">Reservasi</th><td><span class="ref" data-ref="J7-RES-CPO">J7-RES-CPO</span></td></tr>
 <tr><th scope="row">Jumlah (kg)</th><td>63</td></tr>
 <tr><th scope="row">Kendaraan</th><td>Truk demo 02</td></tr>
-<tr><th scope="row">Referensi bukti</th><td>J7-MUAT-CPO</td></tr>
+<tr><th scope="row">Referensi bukti</th><td>Otomatis. Catat nomor yang muncul (contoh J7-MUAT-CPO).</td></tr>
 </tbody></table>
 <details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-SJ-CPO<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-SJ-CPO" placeholder="Tempel nomor dari aplikasi"></label></details>
 <p class="result">Cek sisa uang muka Rp0. Simpan surat jalan satu kali. Tunggu serah terima sebelum menagih.</p>
@@ -623,7 +624,7 @@ input[type=checkbox]{width:20px;height:20px;margin:0;accent-color:var(--blue)}
 <tr><th scope="row">Disengketakan (kg)</th><td>0</td></tr>
 <tr><th scope="row">Penerima</th><td>Gudang pelanggan demo</td></tr>
 <tr><th scope="row">Kondisi mutu</th><td>Sesuai</td></tr>
-<tr><th scope="row">Referensi bukti</th><td>J7-TERIMA-CPO</td></tr>
+<tr><th scope="row">Referensi bukti</th><td>Otomatis. Catat nomor yang muncul (contoh J7-TERIMA-CPO).</td></tr>
 </tbody></table>
 <details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-BAST-CPO<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-BAST-CPO" placeholder="Tempel nomor dari aplikasi"></label></details>
 <p class="result">Simpan bukti serah terima. Jumlah yang disengketakan nol. Gunakan bukti ini sebagai dasar penagihan.</p>
@@ -726,7 +727,7 @@ input[type=checkbox]{width:20px;height:20px;margin:0;accent-color:var(--blue)}
 <tr><th scope="row">Reservasi</th><td><span class="ref" data-ref="J7-RES-PK">J7-RES-PK</span></td></tr>
 <tr><th scope="row">Jumlah (kg)</th><td>15</td></tr>
 <tr><th scope="row">Kendaraan</th><td>Truk demo 02</td></tr>
-<tr><th scope="row">Referensi bukti</th><td>J7-MUAT-PK</td></tr>
+<tr><th scope="row">Referensi bukti</th><td>Otomatis. Catat nomor yang muncul (contoh J7-MUAT-PK).</td></tr>
 </tbody></table>
 <details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-SJ-PK<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-SJ-PK" placeholder="Tempel nomor dari aplikasi"></label></details>
 <p class="result">Simpan surat jalan dan catat nomornya. Pendapatan PK diakui saat pengiriman.</p>
@@ -739,7 +740,7 @@ input[type=checkbox]{width:20px;height:20px;margin:0;accent-color:var(--blue)}
 <tr><th scope="row">Disengketakan (kg)</th><td>0</td></tr>
 <tr><th scope="row">Penerima</th><td>Gudang pelanggan demo</td></tr>
 <tr><th scope="row">Kondisi mutu</th><td>Sesuai</td></tr>
-<tr><th scope="row">Referensi bukti</th><td>J7-TERIMA-PK</td></tr>
+<tr><th scope="row">Referensi bukti</th><td>Otomatis. Catat nomor yang muncul (contoh J7-TERIMA-PK).</td></tr>
 </tbody></table>
 <details class="memo"><summary>Catat nomor asli di sini <span>· opsional</span></summary><p>Nomor akan menggantikan kode contoh di langkah berikutnya pada browser ini.</p><label>Nomor referensi · J7-BAST-PK<input type="text" maxlength="60" autocomplete="off" spellcheck="false" data-no="J7-BAST-PK" placeholder="Tempel nomor dari aplikasi"></label></details>
 <p class="result">Simpan bukti serah terima. Jumlah yang disengketakan nol. Bukti ini melengkapi pengiriman tanpa mencatat pendapatan lagi.</p>
@@ -844,7 +845,7 @@ input[type=checkbox]{width:20px;height:20px;margin:0;accent-color:var(--blue)}
 <tr><th scope="row">Rendemen PK</th><td>15 ÷ 300 = 5%</td></tr>
 <tr><th scope="row">Kekurangan kas untuk gaji</th><td>Rp4.900.000 − Rp388.575 = Rp4.511.425</td></tr>
 </tbody></table>
-<p class="result">Cocokkan slip, bukti serah terima, mutasi dan voucher. Skenario berakhir dengan utang gaji terbuka. Jangan membuat penerimaan fiktif atau menandai gaji lunas.</p>
+<p class="result">Langkah ini hanya untuk memeriksa hasil. Tidak perlu membuat transaksi. Buka Laporan dan ekspor untuk unit PKS bulan Januari 2027. Cocokkan slip, bukti serah terima, mutasi dan voucher. Skenario berakhir dengan utang gaji terbuka. Jangan membuat penerimaan fiktif atau menandai gaji lunas.</p>
 <footer><label><input type="checkbox" data-number="73">Langkah selesai</label></footer></article>
 <div class="paging"><a href="#g9">← Sebelumnya</a><a href="#g1">Kembali ke awal ↑</a></div></section>
 </main></div>
